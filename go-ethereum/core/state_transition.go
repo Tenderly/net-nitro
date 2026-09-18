@@ -22,6 +22,7 @@ import (
 	"math"
 	"math/big"
 
+	"github.com/holiman/uint256"
 	"github.com/tenderly/net-nitro/go-ethereum/arbitrum/multigas"
 	"github.com/tenderly/net-nitro/go-ethereum/common"
 	"github.com/tenderly/net-nitro/go-ethereum/core/rawdb"
@@ -30,7 +31,6 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/core/vm"
 	"github.com/tenderly/net-nitro/go-ethereum/crypto/kzg4844"
 	"github.com/tenderly/net-nitro/go-ethereum/params"
-	"github.com/holiman/uint256"
 )
 
 // ExecutionResult includes all output after executing given evm
@@ -494,7 +494,7 @@ func (st *stateTransition) buyGas() error {
 	if overflow {
 		return fmt.Errorf("%w: address %v required balance exceeds 256 bits", ErrInsufficientFunds, st.msg.From.Hex())
 	}
-	if have, want := st.state.GetBalance(st.msg.From), balanceCheckU256; have.Cmp(want) < 0 {
+	if have, want := st.state.GetBalance(st.msg.From), balanceCheckU256; !st.evm.Config.DisableBalanceCheck && have.Cmp(want) < 0 {
 		return fmt.Errorf("%w: address %v have %v want %v", ErrInsufficientFunds, st.msg.From.Hex(), have, want)
 	}
 	if err := st.gp.SubGas(st.msg.GasLimit); err != nil {
@@ -508,11 +508,24 @@ func (st *stateTransition) buyGas() error {
 
 	st.initialGas = st.msg.GasLimit
 	mgvalU256, _ := uint256.FromBig(mgval)
+	if st.evm.Config.DisableBalanceCheck {
+		// Simulations charge gas with saturating subtraction and keep the full refund.
+		if balance := st.state.GetBalance(st.msg.From); mgvalU256.Cmp(balance) > 0 {
+			mgvalU256.Set(balance)
+		}
+	}
 	st.state.SubBalance(st.msg.From, mgvalU256, tracing.BalanceDecreaseGasBuy)
+	if st.evm.Config.DisableBalanceCheck {
+		// Fund only the top-level value transfer; nested calls keep their balance checks.
+		value := uint256.MustFromBig(st.msg.Value)
+		if balance := st.state.GetBalance(st.msg.From); balance.Cmp(value) < 0 {
+			st.state.AddBalance(st.msg.From, new(uint256.Int).Sub(value, balance), tracing.BalanceChangeUnspecified)
+		}
+	}
 
 	// Arbitrum: record fee payment
 	if tracer := st.evm.Config.Tracer; tracer != nil && tracer.CaptureArbitrumTransfer != nil {
-		tracer.CaptureArbitrumTransfer(&st.msg.From, nil, mgval, true, tracing.BalanceDecreaseGasBuy)
+		tracer.CaptureArbitrumTransfer(&st.msg.From, nil, mgvalU256.ToBig(), true, tracing.BalanceDecreaseGasBuy)
 	}
 
 	return nil
@@ -562,13 +575,13 @@ func (st *stateTransition) preCheck() error {
 				return fmt.Errorf("%w: address %v, maxPriorityFeePerGas bit length: %d", ErrTipVeryHigh,
 					msg.From.Hex(), l)
 			}
-			if msg.GasFeeCap.Cmp(msg.GasTipCap) < 0 {
+			if !st.evm.Config.DisablePriorityFeeCheck && msg.GasFeeCap.Cmp(msg.GasTipCap) < 0 {
 				return fmt.Errorf("%w: address %v, maxPriorityFeePerGas: %s, maxFeePerGas: %s", ErrTipAboveFeeCap,
 					msg.From.Hex(), msg.GasTipCap, msg.GasFeeCap)
 			}
 			// This will panic if baseFee is nil, but basefee presence is verified
 			// as part of header validation.
-			if msg.GasFeeCap.Cmp(st.evm.Context.BaseFee) < 0 {
+			if !st.evm.Config.DisableBaseFeeCheck && msg.GasFeeCap.Cmp(st.evm.Context.BaseFee) < 0 {
 				return fmt.Errorf("%w: address %v, maxFeePerGas: %s, baseFee: %s", ErrFeeCapTooLow,
 					msg.From.Hex(), msg.GasFeeCap, st.evm.Context.BaseFee)
 			}
@@ -811,6 +824,10 @@ func (st *stateTransition) execute() (*ExecutionResult, error) {
 	effectiveTip := msg.GasPrice
 	if rules.IsLondon {
 		effectiveTip = new(big.Int).Sub(msg.GasPrice, st.evm.Context.BaseFee)
+		if st.evm.Config.DisableBaseFeeCheck && effectiveTip.Sign() < 0 {
+			// Underpriced transactions pay no tip; do not convert a negative value to uint256.
+			effectiveTip.SetUint64(0)
+		}
 	}
 	effectiveTipU256, _ := uint256.FromBig(effectiveTip)
 	gasUsed := st.gasUsed()
