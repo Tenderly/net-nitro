@@ -19,12 +19,12 @@ package vm
 import (
 	"fmt"
 
+	"github.com/holiman/uint256"
 	"github.com/tenderly/net-nitro/go-ethereum/arbitrum/multigas"
 	"github.com/tenderly/net-nitro/go-ethereum/common"
 	"github.com/tenderly/net-nitro/go-ethereum/common/math"
 	"github.com/tenderly/net-nitro/go-ethereum/core/state"
 	"github.com/tenderly/net-nitro/go-ethereum/core/tracing"
-	"github.com/holiman/uint256"
 )
 
 // Config are the configuration options for the Interpreter
@@ -33,6 +33,10 @@ type Config struct {
 	NoBaseFee               bool  // Forces the EIP-1559 baseFee to 0 (needed for 0 price calls)
 	EnablePreimageRecording bool  // Enables recording of SHA3/keccak preimages
 	ExtraEips               []int // Additional EIPS that are to be enabled
+
+	DisableBaseFeeCheck     bool // Permit fee caps below the block base fee without changing fee fields.
+	DisablePriorityFeeCheck bool // Permit priority fees above the fee cap.
+	DisableBalanceCheck     bool // Use simulated caller funding while retaining gas charges and refunds.
 
 	StatelessSelfValidation bool // Generate execution witnesses and self-check against them (testing purpose)
 	EnableWitnessStats      bool // Whether trie access statistics collection is enabled

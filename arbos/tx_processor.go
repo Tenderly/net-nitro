@@ -548,6 +548,10 @@ func (p *TxProcessor) GasChargingHook(gasRemaining *uint64, intrinsicGas uint64)
 			p.state.Restrict(p.state.L1PricingState().AddToUnitsSinceUpdate(calldataUnits))
 		}
 		p.posterGas = GetPosterGas(p.state, actualGasPrice, p.msg.TxRunContext, posterCost)
+		if p.hasRelaxedBaseFee() {
+			// Free calls still consume poster gas, but cannot pay the fallback base fee.
+			actualGasPrice = p.GetPaidGasPrice()
+		}
 		p.PosterFee = arbmath.BigMulByUint(actualGasPrice, p.posterGas) // round down
 		gasNeededToStartEVM = p.posterGas
 	}
@@ -617,6 +621,10 @@ func (p *TxProcessor) EndTxHook(gasLeft uint64, usedMultiGas multigas.MultiGas, 
 		basefee = p.evm.Context.BaseFeeInBlock
 	} else {
 		basefee = p.evm.Context.BaseFee
+	}
+	if p.hasRelaxedBaseFee() {
+		// Fee recipients cannot receive more base fee than this transaction paid.
+		basefee = arbmath.BigMin(basefee, p.GetPaidGasPrice())
 	}
 
 	var multiDimensionalCost *big.Int
@@ -923,8 +931,17 @@ func (p *TxProcessor) GetPaidGasPrice() *big.Int {
 	if p.CollectTips() {
 		return p.evm.GasPrice
 	}
+	if p.hasRelaxedBaseFee() {
+		return arbmath.BigMin(p.evm.Context.BaseFee, p.msg.GasPrice)
+	}
 	// p.evm.Context.BaseFee is already lowered to 0 when vm runs with NoBaseFee flag and 0 gas price
 	return p.evm.Context.BaseFee
+}
+
+func (p *TxProcessor) hasRelaxedBaseFee() bool {
+	// Native Arbitrum transactions have separate funding and refund rules.
+	return p.evm.Config.DisableBaseFeeCheck &&
+		(p.msg.Tx == nil || p.msg.Tx.Type() < types.ArbitrumDepositTxType)
 }
 
 func (p *TxProcessor) GasPriceOp(evm *vm.EVM) *big.Int {
