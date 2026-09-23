@@ -672,7 +672,11 @@ func (st *stateTransition) execute() (*ExecutionResult, error) {
 	// Arbitrum: drop tip when tip collection is not enabled
 	if !st.evm.ProcessingHook.CollectTips() && st.msg.GasPrice.Cmp(st.evm.Context.BaseFee) > 0 {
 		st.msg.GasPrice = st.evm.Context.BaseFee
-		st.msg.GasTipCap = common.Big0
+		// Opt-in checks validate the submitted priority fee even when ArbOS
+		// does not collect it. Reducing the paid price must not bypass them.
+		if !st.evm.Config.DisableBaseFeeCheck && !st.evm.Config.DisablePriorityFeeCheck && !st.evm.Config.DisableBalanceCheck {
+			st.msg.GasTipCap = common.Big0
+		}
 	}
 
 	// Check clauses 1-3, buy gas if everything is correct

@@ -4,6 +4,7 @@ import (
 	"math/big"
 	"testing"
 
+	"github.com/holiman/uint256"
 	"github.com/stretchr/testify/require"
 	"github.com/tenderly/net-nitro/arbos/arbosState"
 	"github.com/tenderly/net-nitro/arbos/l1pricing"
@@ -15,6 +16,40 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 	"github.com/tenderly/net-nitro/go-ethereum/core/vm"
 )
+
+func TestExecutionValidationPriorityFeeBeforeDroppingTips(t *testing.T) {
+	for _, tc := range []struct {
+		name             string
+		relaxBaseFee     bool
+		relaxPriorityFee bool
+		widePriorityFee  bool
+		wantErr          error
+	}{
+		{name: "native tip dropping unchanged"},
+		{name: "mining checks submitted priority fee", relaxBaseFee: true, wantErr: core.ErrTipAboveFeeCap},
+		{name: "simulation allows high priority fee", relaxBaseFee: true, relaxPriorityFee: true},
+		{name: "simulation keeps priority fee width check", relaxBaseFee: true, relaxPriorityFee: true, widePriorityFee: true, wantErr: core.ErrTipVeryHigh},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			processor := newValidationTxProcessor(t, tc.relaxBaseFee, 20)
+			evm, msg := processor.evm, processor.msg
+			evm.Config.DisablePriorityFeeCheck = tc.relaxPriorityFee
+			evm.ProcessingHook = processor
+			msg.GasTipCap.SetInt64(30)
+			if tc.widePriorityFee {
+				msg.GasTipCap.Lsh(big.NewInt(1), 256)
+			}
+			msg.Tx = types.NewTx(&types.DynamicFeeTx{
+				ChainID: evm.ChainConfig().ChainID, Gas: msg.GasLimit, To: msg.To,
+				GasFeeCap: msg.GasFeeCap, GasTipCap: msg.GasTipCap, Value: msg.Value,
+			})
+			evm.StateDB.AddBalance(msg.From, uint256.NewInt(3_000_000), tracing.BalanceChangeUnspecified)
+			require.NoError(t, processor.state.L1PricingState().SetPricePerUnit(big.NewInt(1)))
+			_, err := core.ApplyMessage(evm, msg, new(core.GasPool).AddGas(msg.GasLimit))
+			require.ErrorIs(t, err, tc.wantErr)
+		})
+	}
+}
 
 func newValidationTxProcessor(t *testing.T, disableBaseFeeCheck bool, gasPrice int64) *TxProcessor {
 	t.Helper()
