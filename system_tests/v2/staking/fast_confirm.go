@@ -6,12 +6,12 @@ package staking
 import (
 	"time"
 
-	"github.com/ethereum/go-ethereum/accounts/abi/bind"
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/accounts/abi/bind"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
 
-	"github.com/offchainlabs/nitro/solgen/go/contractsgen"
-	"github.com/offchainlabs/nitro/solgen/go/v3_2_0/rollupgen"
-	"github.com/offchainlabs/nitro/system_tests/v2/systest"
+	"github.com/tenderly/net-nitro/solgen/go/contractsgen"
+	"github.com/tenderly/net-nitro/solgen/go/v3_2_0/rollupgen"
+	"github.com/tenderly/net-nitro/system_tests/v2/systest"
 )
 
 var staker = systest.WithFollower(systest.Stakes())

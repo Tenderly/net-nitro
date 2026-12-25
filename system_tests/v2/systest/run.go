@@ -19,7 +19,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/offchainlabs/nitro/util/testhelpers"
+	"github.com/tenderly/net-nitro/util/testhelpers"
 )
 
 // defaultTestTimeout is the per-scenario wall-clock backstop when no

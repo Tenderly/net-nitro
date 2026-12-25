@@ -8,10 +8,10 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/node"
+	"github.com/tenderly/net-nitro/go-ethereum/node"
 
-	"github.com/offchainlabs/nitro/arbnode"
-	"github.com/offchainlabs/nitro/util/redisutil"
+	"github.com/tenderly/net-nitro/arbnode"
+	"github.com/tenderly/net-nitro/util/redisutil"
 )
 
 func TestWithSeqCoordinatorPanics(t *testing.T) {

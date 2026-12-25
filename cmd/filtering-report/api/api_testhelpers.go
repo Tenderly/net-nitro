@@ -6,11 +6,11 @@ package api
 import (
 	"testing"
 
-	"github.com/ethereum/go-ethereum/node"
+	"github.com/tenderly/net-nitro/go-ethereum/node"
 
-	"github.com/offchainlabs/nitro/cmd/filtering-report/signer"
-	"github.com/offchainlabs/nitro/cmd/genericconf"
-	"github.com/offchainlabs/nitro/util/sqsclient"
+	"github.com/tenderly/net-nitro/cmd/filtering-report/signer"
+	"github.com/tenderly/net-nitro/cmd/genericconf"
+	"github.com/tenderly/net-nitro/util/sqsclient"
 )
 
 func NewTestStack(t testing.TB, queueClient sqsclient.QueueClient, filterSetReporterConfig *genericconf.HTTPClientConfig, sgn *signer.Signer) *node.Node {

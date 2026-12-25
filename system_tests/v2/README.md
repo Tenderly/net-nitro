@@ -316,7 +316,7 @@ It also needs a blank import in `systest/suites_test.go`. Without one,
 `TestRunner` never sees the package:
 
 ```go
-_ "github.com/offchainlabs/nitro/system_tests/v2/<package>"
+_ "github.com/tenderly/net-nitro/system_tests/v2/<package>"
 ```
 
 ### Verifying a test

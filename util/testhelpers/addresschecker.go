@@ -4,8 +4,8 @@
 package testhelpers
 
 import (
-	"github.com/ethereum/go-ethereum/arbitrum/filter"
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/arbitrum/filter"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
 )
 
 // RecordingCheckerState is a fake state.AddressCheckerState that records every

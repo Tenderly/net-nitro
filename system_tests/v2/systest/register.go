@@ -13,7 +13,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/offchainlabs/nitro/util/containers"
+	"github.com/tenderly/net-nitro/util/containers"
 )
 
 // defaultCategory is the implicit category of tests without WithCategory.

@@ -7,10 +7,10 @@ import (
 	"context"
 	"time"
 
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-nitro/go-ethereum/log"
 
-	datapostermetrics "github.com/offchainlabs/nitro/arbnode/dataposter/metrics"
-	"github.com/offchainlabs/nitro/util/arbmath"
+	datapostermetrics "github.com/tenderly/net-nitro/arbnode/dataposter/metrics"
+	"github.com/tenderly/net-nitro/util/arbmath"
 )
 
 const minWait = time.Second * 10

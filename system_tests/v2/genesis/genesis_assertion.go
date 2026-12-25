@@ -7,14 +7,14 @@ import (
 	"log/slog"
 	"math/big"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/ethclient"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/ethclient"
 
-	"github.com/offchainlabs/nitro/bold/protocol"
-	nitroinit "github.com/offchainlabs/nitro/cmd/nitro/init"
-	"github.com/offchainlabs/nitro/solgen/go/v3_2_0/rollupgen"
-	"github.com/offchainlabs/nitro/statetransfer"
-	"github.com/offchainlabs/nitro/system_tests/v2/systest"
+	"github.com/tenderly/net-nitro/bold/protocol"
+	nitroinit "github.com/tenderly/net-nitro/cmd/nitro/init"
+	"github.com/tenderly/net-nitro/solgen/go/v3_2_0/rollupgen"
+	"github.com/tenderly/net-nitro/statetransfer"
+	"github.com/tenderly/net-nitro/system_tests/v2/systest"
 )
 
 func init() {

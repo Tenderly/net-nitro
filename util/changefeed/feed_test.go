@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/offchainlabs/nitro/util/changefeed/changefeedtest"
+	"github.com/tenderly/net-nitro/util/changefeed/changefeedtest"
 )
 
 func TestFeedNotifiesEverySubscriber(t *testing.T) {

@@ -3,7 +3,7 @@
 
 package stylus
 
-import "github.com/ethereum/go-ethereum/common"
+import "github.com/tenderly/net-nitro/go-ethereum/common"
 
 func argsForStorageRead(key common.Hash) []byte {
 	return append([]byte{0x00}, key[:]...)

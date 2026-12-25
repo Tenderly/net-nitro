@@ -7,10 +7,10 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/core/tracing"
-	"github.com/ethereum/go-ethereum/eth/tracers"
+	"github.com/tenderly/net-nitro/go-ethereum/core/tracing"
+	"github.com/tenderly/net-nitro/go-ethereum/eth/tracers"
 
-	"github.com/offchainlabs/nitro/execution/gethexec"
+	"github.com/tenderly/net-nitro/execution/gethexec"
 )
 
 // liveTracer builds the live tracer cfg.VmTrace names, or returns nil when it names none.

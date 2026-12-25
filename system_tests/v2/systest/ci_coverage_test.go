@@ -19,7 +19,7 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/ethereum/go-ethereum/params/forks"
+	"github.com/tenderly/net-nitro/go-ethereum/params/forks"
 )
 
 type ciJob struct {

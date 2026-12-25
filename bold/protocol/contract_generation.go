@@ -7,7 +7,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/offchainlabs/nitro/mel"
+	"github.com/tenderly/net-nitro/mel"
 )
 
 var ErrUnsupportedContractGeneration = errors.New("unsupported contract generation")

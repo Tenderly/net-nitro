@@ -7,10 +7,10 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-nitro/go-ethereum/params"
 
-	"github.com/offchainlabs/nitro/util/containers"
-	testflag "github.com/offchainlabs/nitro/util/testhelpers/flag"
+	"github.com/tenderly/net-nitro/util/containers"
+	testflag "github.com/tenderly/net-nitro/util/testhelpers/flag"
 )
 
 func TestPinMatrixConflictPanics(t *testing.T) {

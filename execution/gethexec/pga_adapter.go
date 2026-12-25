@@ -9,11 +9,11 @@ import (
 	"math/big"
 	"time"
 
-	"github.com/ethereum/go-ethereum/core"
-	"github.com/ethereum/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/core"
+	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 
-	"github.com/offchainlabs/nitro/execution/gethexec/pga"
-	"github.com/offchainlabs/nitro/util/arbmath"
+	"github.com/tenderly/net-nitro/execution/gethexec/pga"
+	"github.com/tenderly/net-nitro/util/arbmath"
 )
 
 var _ pga.Tx = txQueueItem{}

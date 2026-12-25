@@ -6,11 +6,11 @@ package batching
 import (
 	"math/big"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 
-	"github.com/offchainlabs/nitro/arbnode"
-	"github.com/offchainlabs/nitro/system_tests/v2/systest"
+	"github.com/tenderly/net-nitro/arbnode"
+	"github.com/tenderly/net-nitro/system_tests/v2/systest"
 )
 
 var parallelPosterRedis = systest.NewRedis()

@@ -9,16 +9,16 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/ethereum/go-ethereum/accounts/abi"
-	"github.com/ethereum/go-ethereum/accounts/abi/bind"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/accounts/abi"
+	"github.com/tenderly/net-nitro/go-ethereum/accounts/abi/bind"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 
-	"github.com/offchainlabs/nitro/bold/protocol"
-	mel0challengeV2gen "github.com/offchainlabs/nitro/solgen/go/mel0/challengeV2gen"
-	mel0rollupgen "github.com/offchainlabs/nitro/solgen/go/mel0/rollupgen"
-	"github.com/offchainlabs/nitro/solgen/go/v3_2_0/challengeV2gen"
-	"github.com/offchainlabs/nitro/solgen/go/v3_2_0/rollupgen"
+	"github.com/tenderly/net-nitro/bold/protocol"
+	mel0challengeV2gen "github.com/tenderly/net-nitro/solgen/go/mel0/challengeV2gen"
+	mel0rollupgen "github.com/tenderly/net-nitro/solgen/go/mel0/rollupgen"
+	"github.com/tenderly/net-nitro/solgen/go/v3_2_0/challengeV2gen"
+	"github.com/tenderly/net-nitro/solgen/go/v3_2_0/rollupgen"
 )
 
 func TestNewRollupCodec_UnknownGeneration_ReturnsErrUnsupportedContractGeneration(t *testing.T) {

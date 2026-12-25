@@ -7,7 +7,7 @@ package l3
 import (
 	"math/big"
 
-	"github.com/offchainlabs/nitro/system_tests/v2/systest"
+	"github.com/tenderly/net-nitro/system_tests/v2/systest"
 )
 
 var l2UserBalance = big.NewInt(1e18)

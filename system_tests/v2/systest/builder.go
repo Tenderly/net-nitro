@@ -14,12 +14,12 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-nitro/go-ethereum/params"
 
-	"github.com/offchainlabs/nitro/solgen/go/v3_2_0/rollupgen"
-	arbtest "github.com/offchainlabs/nitro/system_tests"
-	"github.com/offchainlabs/nitro/util/containers"
-	"github.com/offchainlabs/nitro/util/testhelpers/externall1"
+	"github.com/tenderly/net-nitro/solgen/go/v3_2_0/rollupgen"
+	arbtest "github.com/tenderly/net-nitro/system_tests"
+	"github.com/tenderly/net-nitro/util/containers"
+	"github.com/tenderly/net-nitro/util/testhelpers/externall1"
 )
 
 // builder is the mutable state collected by TestOptions during Test.

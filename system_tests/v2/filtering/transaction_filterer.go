@@ -7,14 +7,14 @@ import (
 	"math/big"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 
-	"github.com/offchainlabs/nitro/cmd/transaction-filterer/api"
-	"github.com/offchainlabs/nitro/cmd/transaction-filterer/pruner"
-	"github.com/offchainlabs/nitro/cmd/transaction-filterer/submitter"
-	"github.com/offchainlabs/nitro/solgen/go/precompilesgen"
-	"github.com/offchainlabs/nitro/system_tests/v2/systest"
+	"github.com/tenderly/net-nitro/cmd/transaction-filterer/api"
+	"github.com/tenderly/net-nitro/cmd/transaction-filterer/pruner"
+	"github.com/tenderly/net-nitro/cmd/transaction-filterer/submitter"
+	"github.com/tenderly/net-nitro/solgen/go/precompilesgen"
+	"github.com/tenderly/net-nitro/system_tests/v2/systest"
 )
 
 type filtererService struct {

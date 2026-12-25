@@ -6,10 +6,10 @@ package gethexec
 import (
 	"math/rand/v2"
 
-	"github.com/ethereum/go-ethereum/metrics"
+	"github.com/tenderly/net-nitro/go-ethereum/metrics"
 
-	"github.com/offchainlabs/nitro/execution/gethexec/pga"
-	"github.com/offchainlabs/nitro/util/arbmath"
+	"github.com/tenderly/net-nitro/execution/gethexec/pga"
+	"github.com/tenderly/net-nitro/util/arbmath"
 )
 
 var (

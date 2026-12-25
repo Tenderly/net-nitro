@@ -9,11 +9,11 @@ import (
 	"log/slog"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-nitro/go-ethereum/log"
 
-	"github.com/offchainlabs/nitro/arbutil"
-	"github.com/offchainlabs/nitro/util/headerreader"
-	"github.com/offchainlabs/nitro/util/testhelpers"
+	"github.com/tenderly/net-nitro/arbutil"
+	"github.com/tenderly/net-nitro/util/headerreader"
+	"github.com/tenderly/net-nitro/util/testhelpers"
 )
 
 func TestConsensusExecutionSyncer_PushFinalityData_LogsMsgCountErrors(t *testing.T) {

@@ -9,12 +9,12 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/params"
 
-	"github.com/offchainlabs/nitro/arbos/arbostypes"
-	"github.com/offchainlabs/nitro/cmd/chaininfo"
-	arbtest "github.com/offchainlabs/nitro/system_tests"
+	"github.com/tenderly/net-nitro/arbos/arbostypes"
+	"github.com/tenderly/net-nitro/cmd/chaininfo"
+	arbtest "github.com/tenderly/net-nitro/system_tests"
 )
 
 // buildStep starts one part of a run, such as a node, after the steps named in `after`.

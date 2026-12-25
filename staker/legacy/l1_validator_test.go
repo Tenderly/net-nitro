@@ -8,8 +8,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/offchainlabs/nitro/arbutil"
-	"github.com/offchainlabs/nitro/staker"
+	"github.com/tenderly/net-nitro/arbutil"
+	"github.com/tenderly/net-nitro/staker"
 )
 
 type currentPositionTestStreamer struct {

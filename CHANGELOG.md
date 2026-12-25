@@ -72,7 +72,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 - Removed metric `arb/multigas_used/singledim`. [[commit]](https://github.com/OffchainLabs/nitro/commit/227bda2ff89d8d4eee8a6bd88d461f98be321e2f)
 - Removed metric `arb/multigas_used/l2calldata`. [[commit]](https://github.com/OffchainLabs/nitro/commit/227bda2ff89d8d4eee8a6bd88d461f98be321e2f)
 - Removed metric `arb/multigas_used/wasmcomputation`. [[commit]](https://github.com/OffchainLabs/nitro/commit/227bda2ff89d8d4eee8a6bd88d461f98be321e2f)
-- **Breaking:** Removed the `deploy` binary and the `github.com/offchainlabs/nitro/deploy` package. [[commit]](https://github.com/OffchainLabs/nitro/commit/cb260e27c2de38b160cfebe6965de94628c4aa62)
+- **Breaking:** Removed the `deploy` binary and the `github.com/tenderly/net-nitro/deploy` package. [[commit]](https://github.com/OffchainLabs/nitro/commit/cb260e27c2de38b160cfebe6965de94628c4aa62)
 
 ### Fixed
 

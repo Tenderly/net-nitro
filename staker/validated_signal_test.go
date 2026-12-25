@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/offchainlabs/nitro/util/changefeed/changefeedtest"
+	"github.com/tenderly/net-nitro/util/changefeed/changefeedtest"
 )
 
 // TestSetValidatedSignalsEverySubscriber asserts that every subscriber wakes on

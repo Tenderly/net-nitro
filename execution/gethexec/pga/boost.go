@@ -6,7 +6,7 @@ package pga
 import (
 	"math/bits"
 
-	"github.com/offchainlabs/nitro/util/arbmath"
+	"github.com/tenderly/net-nitro/util/arbmath"
 )
 
 // SizeFactorBips returns ((maxTxDataSize - txSize) / maxTxDataSize)^exponent in basis points, truncating after each

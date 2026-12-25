@@ -7,9 +7,9 @@ import (
 	"math"
 	"math/big"
 
-	"github.com/ethereum/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 
-	"github.com/offchainlabs/nitro/arbnode"
+	"github.com/tenderly/net-nitro/arbnode"
 )
 
 const l3ChainID = 333333

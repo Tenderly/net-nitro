@@ -10,13 +10,13 @@ import (
 	"os"
 	"time"
 
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-nitro/go-ethereum/rpc"
 
-	dataposterconfig "github.com/offchainlabs/nitro/arbnode/dataposter/config"
-	"github.com/offchainlabs/nitro/arbnode/dataposter/externalsignertest"
-	"github.com/offchainlabs/nitro/cmd/genericconf"
-	"github.com/offchainlabs/nitro/cmd/util"
-	"github.com/offchainlabs/nitro/util/testhelpers"
+	dataposterconfig "github.com/tenderly/net-nitro/arbnode/dataposter/config"
+	"github.com/tenderly/net-nitro/arbnode/dataposter/externalsignertest"
+	"github.com/tenderly/net-nitro/cmd/genericconf"
+	"github.com/tenderly/net-nitro/cmd/util"
+	"github.com/tenderly/net-nitro/util/testhelpers"
 )
 
 func main() {

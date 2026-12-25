@@ -12,10 +12,10 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/lru"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/common/lru"
 
-	"github.com/offchainlabs/nitro/util/warmbuffer"
+	"github.com/tenderly/net-nitro/util/warmbuffer"
 )
 
 type HashingScheme string

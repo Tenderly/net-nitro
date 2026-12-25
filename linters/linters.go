@@ -6,15 +6,15 @@ package main
 import (
 	"golang.org/x/tools/go/analysis/multichecker"
 
-	"github.com/offchainlabs/nitro/linters/deferinloop"
-	"github.com/offchainlabs/nitro/linters/jsonneverempty"
-	"github.com/offchainlabs/nitro/linters/koanf"
-	"github.com/offchainlabs/nitro/linters/logfmt"
-	"github.com/offchainlabs/nitro/linters/namedfieldsinit"
-	"github.com/offchainlabs/nitro/linters/pointercheck"
-	"github.com/offchainlabs/nitro/linters/prometheusmetrics"
-	"github.com/offchainlabs/nitro/linters/rightshift"
-	"github.com/offchainlabs/nitro/linters/structinit"
+	"github.com/tenderly/net-nitro/linters/deferinloop"
+	"github.com/tenderly/net-nitro/linters/jsonneverempty"
+	"github.com/tenderly/net-nitro/linters/koanf"
+	"github.com/tenderly/net-nitro/linters/logfmt"
+	"github.com/tenderly/net-nitro/linters/namedfieldsinit"
+	"github.com/tenderly/net-nitro/linters/pointercheck"
+	"github.com/tenderly/net-nitro/linters/prometheusmetrics"
+	"github.com/tenderly/net-nitro/linters/rightshift"
+	"github.com/tenderly/net-nitro/linters/structinit"
 )
 
 func main() {

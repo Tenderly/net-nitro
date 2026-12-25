@@ -7,18 +7,18 @@ import (
 	"context"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/ethclient"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/ethclient"
 
-	"github.com/offchainlabs/nitro/daprovider"
-	"github.com/offchainlabs/nitro/daprovider/data_streaming"
-	"github.com/offchainlabs/nitro/daprovider/referenceda"
-	dapserver "github.com/offchainlabs/nitro/daprovider/server"
-	"github.com/offchainlabs/nitro/solgen/go/localgen"
-	"github.com/offchainlabs/nitro/solgen/go/v3_2_0/ospgen"
-	arbtest "github.com/offchainlabs/nitro/system_tests"
-	"github.com/offchainlabs/nitro/util/signature"
+	"github.com/tenderly/net-nitro/daprovider"
+	"github.com/tenderly/net-nitro/daprovider/data_streaming"
+	"github.com/tenderly/net-nitro/daprovider/referenceda"
+	dapserver "github.com/tenderly/net-nitro/daprovider/server"
+	"github.com/tenderly/net-nitro/solgen/go/localgen"
+	"github.com/tenderly/net-nitro/solgen/go/v3_2_0/ospgen"
+	arbtest "github.com/tenderly/net-nitro/system_tests"
+	"github.com/tenderly/net-nitro/util/signature"
 )
 
 // referenceDAProvider is WithDA(DAReferenceDA)'s backend. arbnode stores batches through it only on

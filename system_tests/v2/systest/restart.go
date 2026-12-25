@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"slices"
 
-	"github.com/offchainlabs/nitro/util/testhelpers/env"
+	"github.com/tenderly/net-nitro/util/testhelpers/env"
 )
 
 // Restart stops the node if it is running and starts it again on the same data

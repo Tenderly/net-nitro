@@ -13,9 +13,9 @@ import (
 
 	"github.com/gobwas/ws"
 
-	"github.com/offchainlabs/nitro/arbutil"
-	"github.com/offchainlabs/nitro/broadcaster/backlog"
-	m "github.com/offchainlabs/nitro/broadcaster/message"
+	"github.com/tenderly/net-nitro/arbutil"
+	"github.com/tenderly/net-nitro/broadcaster/backlog"
+	m "github.com/tenderly/net-nitro/broadcaster/message"
 )
 
 // startTestClientConnection runs a ClientConnection over a net.Pipe with no ClientManager, so the

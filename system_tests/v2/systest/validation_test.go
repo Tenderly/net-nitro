@@ -13,18 +13,18 @@ import (
 
 	"github.com/alicebob/miniredis/v2"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/trie"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/trie"
 
-	"github.com/offchainlabs/nitro/arbnode"
-	"github.com/offchainlabs/nitro/execution/gethexec"
-	"github.com/offchainlabs/nitro/pubsub"
-	"github.com/offchainlabs/nitro/util/containers"
-	"github.com/offchainlabs/nitro/util/redisutil"
-	testflag "github.com/offchainlabs/nitro/util/testhelpers/flag"
-	"github.com/offchainlabs/nitro/validator/server_api"
-	valnoderedis "github.com/offchainlabs/nitro/validator/valnode/redis"
+	"github.com/tenderly/net-nitro/arbnode"
+	"github.com/tenderly/net-nitro/execution/gethexec"
+	"github.com/tenderly/net-nitro/pubsub"
+	"github.com/tenderly/net-nitro/util/containers"
+	"github.com/tenderly/net-nitro/util/redisutil"
+	testflag "github.com/tenderly/net-nitro/util/testhelpers/flag"
+	"github.com/tenderly/net-nitro/validator/server_api"
+	valnoderedis "github.com/tenderly/net-nitro/validator/valnode/redis"
 )
 
 func TestValidatingSequencerStampsBuilder(t *testing.T) {

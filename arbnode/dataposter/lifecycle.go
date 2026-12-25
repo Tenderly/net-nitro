@@ -10,16 +10,16 @@ import (
 	"math/big"
 	"strings"
 
-	"github.com/ethereum/go-ethereum/core"
-	"github.com/ethereum/go-ethereum/core/txpool/legacypool"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-nitro/go-ethereum/core"
+	"github.com/tenderly/net-nitro/go-ethereum/core/txpool/legacypool"
+	"github.com/tenderly/net-nitro/go-ethereum/log"
+	"github.com/tenderly/net-nitro/go-ethereum/params"
+	"github.com/tenderly/net-nitro/go-ethereum/rpc"
 
-	datapostermetrics "github.com/offchainlabs/nitro/arbnode/dataposter/metrics"
-	"github.com/offchainlabs/nitro/arbnode/dataposter/state"
-	"github.com/offchainlabs/nitro/arbnode/dataposter/storage"
-	"github.com/offchainlabs/nitro/util/arbmath"
+	datapostermetrics "github.com/tenderly/net-nitro/arbnode/dataposter/metrics"
+	"github.com/tenderly/net-nitro/arbnode/dataposter/state"
+	"github.com/tenderly/net-nitro/arbnode/dataposter/storage"
+	"github.com/tenderly/net-nitro/util/arbmath"
 )
 
 var ErrExceedsMaxMempoolSize = errors.New("posting this transaction will exceed max mempool size")

@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/offchainlabs/nitro/util/redisutil"
+	"github.com/tenderly/net-nitro/util/redisutil"
 )
 
 // coordinatorSpec is what WithSeqCoordinator declared for a test.

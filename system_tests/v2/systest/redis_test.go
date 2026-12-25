@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/offchainlabs/nitro/util/redisutil"
+	"github.com/tenderly/net-nitro/util/redisutil"
 )
 
 func TestWithRedisDB(t *testing.T) {
