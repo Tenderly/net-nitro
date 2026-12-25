@@ -23,8 +23,8 @@ import (
 	"os"
 
 	"github.com/tenderly/net-nitro/go-ethereum/core/history"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/flags"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/utesting"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/flags"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/utesting"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/tenderly/net-nitro/go-ethereum/params"
 	"github.com/tenderly/net-nitro/go-ethereum/rpc"

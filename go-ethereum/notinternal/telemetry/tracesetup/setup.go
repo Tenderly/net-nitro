@@ -24,7 +24,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/tenderly/net-nitro/go-ethereum/internal/version"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/version"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/tenderly/net-nitro/go-ethereum/node"
 	"go.opentelemetry.io/otel"

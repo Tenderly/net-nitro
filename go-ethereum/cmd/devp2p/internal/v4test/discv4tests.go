@@ -25,7 +25,7 @@ import (
 	"time"
 
 	"github.com/tenderly/net-nitro/go-ethereum/crypto"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/utesting"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/utesting"
 	"github.com/tenderly/net-nitro/go-ethereum/p2p/discover/v4wire"
 	"github.com/tenderly/net-nitro/go-ethereum/p2p/enode"
 )

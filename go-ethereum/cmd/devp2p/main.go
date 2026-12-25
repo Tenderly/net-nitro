@@ -21,8 +21,8 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/tenderly/net-nitro/go-ethereum/internal/debug"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/flags"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/debug"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/flags"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/tenderly/net-nitro/go-ethereum/p2p/enode"
 	"github.com/tenderly/net-nitro/go-ethereum/rpc"

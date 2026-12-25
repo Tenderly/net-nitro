@@ -26,7 +26,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tenderly/net-nitro/go-ethereum/internal/version"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/version"
 )
 
 const (

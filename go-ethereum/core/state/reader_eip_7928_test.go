@@ -24,7 +24,7 @@ import (
 
 	"github.com/tenderly/net-nitro/go-ethereum/common"
 	"github.com/tenderly/net-nitro/go-ethereum/core/types"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/testrand"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/testrand"
 )
 
 type countingStateReader struct {

@@ -31,7 +31,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/tenderly/net-nitro/go-ethereum/internal/telemetry"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/telemetry"
 	"go.opentelemetry.io/otel"
 	"go.opentelemetry.io/otel/propagation"
 )

@@ -27,8 +27,8 @@ import (
 
 	"github.com/tenderly/net-nitro/go-ethereum/common"
 	"github.com/tenderly/net-nitro/go-ethereum/core/types"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/era"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/era/e2store"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/era"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/era/e2store"
 	"github.com/tenderly/net-nitro/go-ethereum/rlp"
 	"github.com/golang/snappy"
 )

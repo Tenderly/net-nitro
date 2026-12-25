@@ -23,7 +23,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/tenderly/net-nitro/go-ethereum/internal/utesting"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/utesting"
 	"github.com/tenderly/net-nitro/go-ethereum/p2p/discover/v5wire"
 	"github.com/tenderly/net-nitro/go-ethereum/p2p/enode"
 	"github.com/tenderly/net-nitro/go-ethereum/p2p/enr"

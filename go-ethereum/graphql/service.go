@@ -27,7 +27,7 @@ import (
 	"time"
 
 	"github.com/tenderly/net-nitro/go-ethereum/eth/filters"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/ethapi"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/ethapi"
 	"github.com/tenderly/net-nitro/go-ethereum/node"
 	"github.com/tenderly/net-nitro/go-ethereum/rpc"
 	"github.com/graph-gophers/graphql-go"

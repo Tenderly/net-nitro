@@ -29,7 +29,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tenderly/net-nitro/go-ethereum/internal/testlog"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/testlog"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/tenderly/net-nitro/go-ethereum/p2p/discover/v4wire"
 	"github.com/tenderly/net-nitro/go-ethereum/p2p/discover/v5wire"

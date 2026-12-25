@@ -23,7 +23,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/tenderly/net-nitro/go-ethereum/internal/version"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/version"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/mattn/go-isatty"
 	"github.com/urfave/cli/v2"

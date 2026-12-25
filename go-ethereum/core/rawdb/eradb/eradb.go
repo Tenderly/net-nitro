@@ -26,9 +26,9 @@ import (
 	"sync"
 
 	"github.com/tenderly/net-nitro/go-ethereum/common/lru"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/era"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/era/execdb"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/era/onedb"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/era"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/era/execdb"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/era/onedb"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/tenderly/net-nitro/go-ethereum/rlp"
 )

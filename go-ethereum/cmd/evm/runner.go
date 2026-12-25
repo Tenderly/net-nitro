@@ -39,7 +39,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 	"github.com/tenderly/net-nitro/go-ethereum/core/vm"
 	"github.com/tenderly/net-nitro/go-ethereum/core/vm/runtime"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/flags"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/flags"
 	"github.com/tenderly/net-nitro/go-ethereum/params"
 	"github.com/tenderly/net-nitro/go-ethereum/triedb"
 	"github.com/tenderly/net-nitro/go-ethereum/triedb/hashdb"

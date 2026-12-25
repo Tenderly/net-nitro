@@ -29,7 +29,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/eth"
 	"github.com/tenderly/net-nitro/go-ethereum/eth/catalyst"
 	"github.com/tenderly/net-nitro/go-ethereum/eth/ethconfig"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/utesting"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/utesting"
 	"github.com/tenderly/net-nitro/go-ethereum/node"
 	"github.com/tenderly/net-nitro/go-ethereum/p2p"
 )

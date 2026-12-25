@@ -25,8 +25,8 @@ import (
 	"regexp"
 	"strconv"
 
-	"github.com/tenderly/net-nitro/go-ethereum/internal/download"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/era"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/download"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/era"
 )
 
 //go:embed checksums_mainnet.txt

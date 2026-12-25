@@ -35,7 +35,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/crypto"
 	"github.com/tenderly/net-nitro/go-ethereum/ethdb"
 	"github.com/tenderly/net-nitro/go-ethereum/ethdb/memorydb"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/tablewriter"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/tablewriter"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"golang.org/x/sync/errgroup"
 )

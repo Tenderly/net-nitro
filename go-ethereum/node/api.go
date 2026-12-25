@@ -23,7 +23,7 @@ import (
 
 	"github.com/tenderly/net-nitro/go-ethereum/common/hexutil"
 	"github.com/tenderly/net-nitro/go-ethereum/crypto"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/debug"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/debug"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/tenderly/net-nitro/go-ethereum/p2p"
 	"github.com/tenderly/net-nitro/go-ethereum/p2p/discover"

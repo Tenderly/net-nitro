@@ -22,7 +22,7 @@ import (
 
 	"github.com/tenderly/net-nitro/go-ethereum/common"
 	"github.com/tenderly/net-nitro/go-ethereum/eth/protocols/eth"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/utesting"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/utesting"
 )
 
 // Eth/71 (EIP-8159) adds BAL exchange to the eth protocol:

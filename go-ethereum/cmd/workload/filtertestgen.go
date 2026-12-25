@@ -27,7 +27,7 @@ import (
 	"time"
 
 	"github.com/tenderly/net-nitro/go-ethereum/common"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/flags"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/flags"
 	"github.com/tenderly/net-nitro/go-ethereum/rpc"
 	"github.com/urfave/cli/v2"
 )

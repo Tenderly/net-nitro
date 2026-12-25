@@ -44,7 +44,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/crypto"
 	"github.com/tenderly/net-nitro/go-ethereum/eth/gasestimator"
 	"github.com/tenderly/net-nitro/go-ethereum/eth/tracers/logger"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/ethapi/override"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/ethapi/override"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/tenderly/net-nitro/go-ethereum/metrics"
 	"github.com/tenderly/net-nitro/go-ethereum/p2p"

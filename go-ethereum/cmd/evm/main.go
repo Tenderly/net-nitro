@@ -27,8 +27,8 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/core/state"
 	"github.com/tenderly/net-nitro/go-ethereum/core/tracing"
 	"github.com/tenderly/net-nitro/go-ethereum/eth/tracers/logger"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/debug"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/flags"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/debug"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/flags"
 	"github.com/tenderly/net-nitro/go-ethereum/params"
 	"github.com/urfave/cli/v2"
 

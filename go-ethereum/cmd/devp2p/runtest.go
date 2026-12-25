@@ -20,8 +20,8 @@ import (
 	"os"
 
 	"github.com/tenderly/net-nitro/go-ethereum/cmd/devp2p/internal/v4test"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/flags"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/utesting"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/flags"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/utesting"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/urfave/cli/v2"
 )

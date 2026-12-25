@@ -24,8 +24,8 @@ import (
 
 	"github.com/tenderly/net-nitro/go-ethereum/beacon/blsync"
 	"github.com/tenderly/net-nitro/go-ethereum/cmd/utils"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/debug"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/flags"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/debug"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/flags"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/tenderly/net-nitro/go-ethereum/node"
 	"github.com/tenderly/net-nitro/go-ethereum/rpc"

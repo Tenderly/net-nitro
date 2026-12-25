@@ -21,8 +21,8 @@ import (
 	"os"
 	"testing"
 
-	"github.com/tenderly/net-nitro/go-ethereum/internal/cmdtest"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/reexec"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/cmdtest"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/reexec"
 )
 
 type testEthkey struct {

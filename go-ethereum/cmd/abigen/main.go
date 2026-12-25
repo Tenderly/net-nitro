@@ -28,7 +28,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/cmd/utils"
 	"github.com/tenderly/net-nitro/go-ethereum/common/compiler"
 	"github.com/tenderly/net-nitro/go-ethereum/crypto"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/flags"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/flags"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/urfave/cli/v2"
 )

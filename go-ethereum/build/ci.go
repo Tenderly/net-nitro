@@ -63,9 +63,9 @@ import (
 	"github.com/cespare/cp"
 	"github.com/tenderly/net-nitro/go-ethereum/common"
 	"github.com/tenderly/net-nitro/go-ethereum/crypto/signify"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/build"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/download"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/version"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/build"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/download"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/version"
 )
 
 var (
@@ -361,8 +361,8 @@ func buildFlags(env build.Environment, staticLinking bool, buildTags []string, t
 	// cgo-linker further down.
 	ld = append(ld, "--buildid=none")
 	if env.Commit != "" {
-		ld = append(ld, "-X", "github.com/tenderly/net-nitro/go-ethereum/internal/version.gitCommit="+env.Commit)
-		ld = append(ld, "-X", "github.com/tenderly/net-nitro/go-ethereum/internal/version.gitDate="+env.Date)
+		ld = append(ld, "-X", "github.com/tenderly/net-nitro/go-ethereum/notinternal/version.gitCommit="+env.Commit)
+		ld = append(ld, "-X", "github.com/tenderly/net-nitro/go-ethereum/notinternal/version.gitDate="+env.Date)
 	}
 	// Strip DWARF on darwin. This used to be required for certain things,
 	// and there is no downside to this, so we just keep doing it.

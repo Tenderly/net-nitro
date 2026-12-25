@@ -37,7 +37,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/core/state"
 	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 	"github.com/tenderly/net-nitro/go-ethereum/eth/filters"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/ethapi"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/ethapi"
 	"github.com/tenderly/net-nitro/go-ethereum/rlp"
 	"github.com/tenderly/net-nitro/go-ethereum/rpc"
 )

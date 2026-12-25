@@ -27,7 +27,7 @@ import (
 	"github.com/dop251/goja"
 	"github.com/tenderly/net-nitro/go-ethereum/common/hexutil"
 	"github.com/tenderly/net-nitro/go-ethereum/console/prompt"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/jsre"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/jsre"
 	"github.com/tenderly/net-nitro/go-ethereum/rpc"
 )
 

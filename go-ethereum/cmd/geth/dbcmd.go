@@ -40,7 +40,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/crypto"
 	"github.com/tenderly/net-nitro/go-ethereum/ethdb"
 	"github.com/tenderly/net-nitro/go-ethereum/ethdb/pebble"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/tablewriter"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/tablewriter"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/tenderly/net-nitro/go-ethereum/rlp"
 	"github.com/tenderly/net-nitro/go-ethereum/trie"

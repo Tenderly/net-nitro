@@ -45,8 +45,8 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/crypto"
 	"github.com/tenderly/net-nitro/go-ethereum/eth/tracers/logger"
 	"github.com/tenderly/net-nitro/go-ethereum/ethdb"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/ethapi"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/ethapi/override"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/ethapi"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/ethapi/override"
 	"github.com/tenderly/net-nitro/go-ethereum/params"
 	"github.com/tenderly/net-nitro/go-ethereum/rpc"
 )

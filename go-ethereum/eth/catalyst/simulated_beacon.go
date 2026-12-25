@@ -34,7 +34,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/crypto/kzg4844"
 	"github.com/tenderly/net-nitro/go-ethereum/eth"
 	"github.com/tenderly/net-nitro/go-ethereum/event"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/telemetry"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/telemetry"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/tenderly/net-nitro/go-ethereum/node"
 	"github.com/tenderly/net-nitro/go-ethereum/params"

@@ -29,7 +29,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/core/txpool/txorder"
 	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 	"github.com/tenderly/net-nitro/go-ethereum/crypto/kzg4844"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/telemetry"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/telemetry"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/tenderly/net-nitro/go-ethereum/metrics"
 	"github.com/holiman/uint256"

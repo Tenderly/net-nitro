@@ -24,8 +24,8 @@ import (
 	"testing"
 
 	"github.com/tenderly/net-nitro/go-ethereum/core/types"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/era/execdb"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/era/onedb"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/era/execdb"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/era/onedb"
 	"github.com/tenderly/net-nitro/go-ethereum/rlp"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"

@@ -24,7 +24,7 @@ import (
 	"testing"
 
 	"github.com/tenderly/net-nitro/go-ethereum/crypto"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/testrand"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/testrand"
 	"github.com/tenderly/net-nitro/go-ethereum/rlp"
 )
 

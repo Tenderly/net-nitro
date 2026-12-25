@@ -20,8 +20,8 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/tenderly/net-nitro/go-ethereum/internal/debug"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/flags"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/debug"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/flags"
 	"github.com/urfave/cli/v2"
 )
 

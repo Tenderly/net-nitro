@@ -22,7 +22,7 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/tenderly/net-nitro/go-ethereum/internal/version"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/version"
 	"github.com/urfave/cli/v2"
 )
 

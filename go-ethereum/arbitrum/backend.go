@@ -14,7 +14,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/eth/filters"
 	"github.com/tenderly/net-nitro/go-ethereum/ethdb"
 	"github.com/tenderly/net-nitro/go-ethereum/event"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/shutdowncheck"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/shutdowncheck"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/tenderly/net-nitro/go-ethereum/node"
 	"github.com/tenderly/net-nitro/go-ethereum/rpc"

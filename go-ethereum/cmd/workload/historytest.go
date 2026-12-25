@@ -24,7 +24,7 @@ import (
 
 	"github.com/tenderly/net-nitro/go-ethereum/common"
 	"github.com/tenderly/net-nitro/go-ethereum/common/hexutil"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/utesting"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/utesting"
 )
 
 // historyTest is the content of a history test.

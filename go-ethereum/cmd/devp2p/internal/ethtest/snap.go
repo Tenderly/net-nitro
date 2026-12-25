@@ -29,7 +29,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 	"github.com/tenderly/net-nitro/go-ethereum/crypto"
 	"github.com/tenderly/net-nitro/go-ethereum/eth/protocols/snap"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/utesting"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/utesting"
 	"github.com/tenderly/net-nitro/go-ethereum/rlp"
 	"github.com/tenderly/net-nitro/go-ethereum/trie"
 	"github.com/tenderly/net-nitro/go-ethereum/trie/trienode"

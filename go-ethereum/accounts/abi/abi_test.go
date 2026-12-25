@@ -29,7 +29,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/common"
 	"github.com/tenderly/net-nitro/go-ethereum/common/math"
 	"github.com/tenderly/net-nitro/go-ethereum/crypto"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/testrand"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/testrand"
 )
 
 const jsondata = `

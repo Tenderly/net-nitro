@@ -25,7 +25,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/core/tracing"
 	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 	"github.com/tenderly/net-nitro/go-ethereum/crypto"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/testrand"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/testrand"
 	"github.com/tenderly/net-nitro/go-ethereum/params"
 	"github.com/tenderly/net-nitro/go-ethereum/triedb"
 	"github.com/holiman/uint256"

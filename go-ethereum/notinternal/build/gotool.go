@@ -25,7 +25,7 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/tenderly/net-nitro/go-ethereum/internal/download"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/download"
 )
 
 type GoToolchain struct {

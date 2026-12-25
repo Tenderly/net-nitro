@@ -23,8 +23,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tenderly/net-nitro/go-ethereum/internal/cmdtest"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/reexec"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/cmdtest"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/reexec"
 	"github.com/tenderly/net-nitro/go-ethereum/rpc"
 )
 

@@ -22,7 +22,7 @@ import (
 	"testing"
 
 	"github.com/tenderly/net-nitro/go-ethereum/ethdb"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/testrand"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/testrand"
 )
 
 // TailGroup is the tail group used by tables created in this test suite. The

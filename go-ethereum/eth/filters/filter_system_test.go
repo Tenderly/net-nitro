@@ -34,7 +34,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/crypto"
 	"github.com/tenderly/net-nitro/go-ethereum/ethdb"
 	"github.com/tenderly/net-nitro/go-ethereum/event"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/ethapi"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/ethapi"
 	"github.com/tenderly/net-nitro/go-ethereum/params"
 	"github.com/tenderly/net-nitro/go-ethereum/rpc"
 	"github.com/tenderly/net-nitro/go-ethereum/triedb"

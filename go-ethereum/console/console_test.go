@@ -30,7 +30,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/core"
 	"github.com/tenderly/net-nitro/go-ethereum/eth"
 	"github.com/tenderly/net-nitro/go-ethereum/eth/ethconfig"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/jsre"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/jsre"
 	"github.com/tenderly/net-nitro/go-ethereum/miner"
 	"github.com/tenderly/net-nitro/go-ethereum/node"
 )

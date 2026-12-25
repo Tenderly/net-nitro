@@ -27,7 +27,7 @@ import (
 	"github.com/davecgh/go-spew/spew"
 	"github.com/tenderly/net-nitro/go-ethereum/common"
 	"github.com/tenderly/net-nitro/go-ethereum/crypto"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/testrand"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/testrand"
 )
 
 func makeTestSet(owner common.Hash, n int, paths [][]byte) *NodeSet {

@@ -5,8 +5,8 @@ import (
 
 	"github.com/tenderly/net-nitro/go-ethereum/common/hexutil"
 	"github.com/tenderly/net-nitro/go-ethereum/core"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/ethapi"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/ethapi/override"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/ethapi"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/ethapi/override"
 	"github.com/tenderly/net-nitro/go-ethereum/rpc"
 )
 

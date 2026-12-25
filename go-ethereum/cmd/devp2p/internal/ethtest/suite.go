@@ -32,7 +32,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/crypto"
 	"github.com/tenderly/net-nitro/go-ethereum/crypto/kzg4844"
 	"github.com/tenderly/net-nitro/go-ethereum/eth/protocols/eth"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/utesting"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/utesting"
 	"github.com/tenderly/net-nitro/go-ethereum/p2p"
 	"github.com/tenderly/net-nitro/go-ethereum/p2p/enode"
 	"github.com/tenderly/net-nitro/go-ethereum/rlp"

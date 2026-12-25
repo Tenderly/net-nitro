@@ -31,8 +31,8 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/crypto"
 	"github.com/tenderly/net-nitro/go-ethereum/eth/tracers"
 	"github.com/tenderly/net-nitro/go-ethereum/eth/tracers/native"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/flags"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/testrand"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/flags"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/testrand"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/urfave/cli/v2"
 )

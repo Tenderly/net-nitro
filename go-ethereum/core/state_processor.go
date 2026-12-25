@@ -31,7 +31,7 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 	"github.com/tenderly/net-nitro/go-ethereum/core/types/bal"
 	"github.com/tenderly/net-nitro/go-ethereum/core/vm"
-	"github.com/tenderly/net-nitro/go-ethereum/internal/telemetry"
+	"github.com/tenderly/net-nitro/go-ethereum/notinternal/telemetry"
 	"github.com/tenderly/net-nitro/go-ethereum/params"
 	"github.com/tenderly/net-nitro/go-ethereum/trie"
 	"github.com/holiman/uint256"
