@@ -28,8 +28,8 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/consensus/beacon"
 	"github.com/tenderly/net-nitro/go-ethereum/consensus/ethash"
 	"github.com/tenderly/net-nitro/go-ethereum/core"
-	"github.com/tenderly/net-nitro/go-ethereum/core/state"
 	"github.com/tenderly/net-nitro/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/core/vm"
 	"github.com/tenderly/net-nitro/go-ethereum/crypto"
 	"github.com/tenderly/net-nitro/go-ethereum/crypto/kzg4844"
 	"github.com/tenderly/net-nitro/go-ethereum/event"
@@ -101,7 +101,7 @@ func (b *testBackend) GetReceipts(ctx context.Context, hash common.Hash) (types.
 	return b.chain.GetReceiptsByHash(hash), nil
 }
 
-func (b *testBackend) Pending() (*types.Block, types.Receipts, *state.StateDB) {
+func (b *testBackend) Pending() (*types.Block, types.Receipts, vm.StateDB) {
 	if b.pending {
 		block := b.chain.GetBlockByNumber(testHead + 1)
 		state, _ := b.chain.StateAt(block.Root(), block.Number(), block.Time())
