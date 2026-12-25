@@ -11,7 +11,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	arbtest "github.com/offchainlabs/nitro/system_tests"
+	arbtest "github.com/tenderly/net-nitro/system_tests"
 )
 
 // PreBuild is a resource a test starts before its L2 nodes build, such as a

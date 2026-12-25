@@ -26,7 +26,7 @@ import (
 	"github.com/mitchellh/mapstructure"
 	"github.com/spf13/pflag"
 
-	"github.com/offchainlabs/nitro/nitroversion"
+	"github.com/tenderly/net-nitro/nitroversion"
 )
 
 func ApplyOverrides(ctx context.Context, f *pflag.FlagSet, k *koanf.Koanf) error {

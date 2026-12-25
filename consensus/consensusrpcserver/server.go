@@ -5,10 +5,10 @@ package consensusrpcserver
 import (
 	"context"
 
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
 
-	"github.com/offchainlabs/nitro/arbutil"
-	"github.com/offchainlabs/nitro/consensus"
+	"github.com/tenderly/net-nitro/arbutil"
+	"github.com/tenderly/net-nitro/consensus"
 )
 
 type ConsensusRPCServer struct {

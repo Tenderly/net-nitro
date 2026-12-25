@@ -11,13 +11,13 @@ import (
 	"github.com/google/uuid"
 	"github.com/johannesboyne/gofakes3"
 
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
 
-	"github.com/offchainlabs/nitro/execution/gethexec"
-	"github.com/offchainlabs/nitro/execution/gethexec/addressfilter"
-	"github.com/offchainlabs/nitro/util/s3client"
-	"github.com/offchainlabs/nitro/util/s3syncer"
-	"github.com/offchainlabs/nitro/util/s3syncer/s3syncertest"
+	"github.com/tenderly/net-nitro/execution/gethexec"
+	"github.com/tenderly/net-nitro/execution/gethexec/addressfilter"
+	"github.com/tenderly/net-nitro/util/s3client"
+	"github.com/tenderly/net-nitro/util/s3syncer"
+	"github.com/tenderly/net-nitro/util/s3syncer/s3syncertest"
 )
 
 const (

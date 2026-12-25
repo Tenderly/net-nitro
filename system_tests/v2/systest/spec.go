@@ -7,9 +7,9 @@ import (
 	"log/slog"
 	"time"
 
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-nitro/go-ethereum/params"
 
-	"github.com/offchainlabs/nitro/util/containers"
+	"github.com/tenderly/net-nitro/util/containers"
 )
 
 // Scenario is a test function. Fails the test via env assertions.

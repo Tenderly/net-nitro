@@ -11,12 +11,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/offchainlabs/nitro/arbnode"
-	"github.com/offchainlabs/nitro/execution/gethexec"
-	"github.com/offchainlabs/nitro/execution/gethexec/addressfilter"
-	"github.com/offchainlabs/nitro/staker"
-	legacystaker "github.com/offchainlabs/nitro/staker/legacy"
-	"github.com/offchainlabs/nitro/wsbroadcastserver"
+	"github.com/tenderly/net-nitro/arbnode"
+	"github.com/tenderly/net-nitro/execution/gethexec"
+	"github.com/tenderly/net-nitro/execution/gethexec/addressfilter"
+	"github.com/tenderly/net-nitro/staker"
+	legacystaker "github.com/tenderly/net-nitro/staker/legacy"
+	"github.com/tenderly/net-nitro/wsbroadcastserver"
 )
 
 const placeholderValnodeURL = "ws://shared"

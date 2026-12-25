@@ -9,10 +9,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/core/state"
+	"github.com/tenderly/net-nitro/go-ethereum/core/state"
 
-	"github.com/offchainlabs/nitro/arbcompress"
-	"github.com/offchainlabs/nitro/arbos/programs"
+	"github.com/tenderly/net-nitro/arbcompress"
+	"github.com/tenderly/net-nitro/arbos/programs"
 )
 
 func TestReadWasmRoundTrips(t *testing.T) {

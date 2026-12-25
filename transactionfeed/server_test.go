@@ -13,7 +13,7 @@ import (
 
 	"github.com/coder/websocket"
 
-	"github.com/ethereum/go-ethereum/metrics"
+	"github.com/tenderly/net-nitro/go-ethereum/metrics"
 )
 
 // Histogram samples silently no-op unless metrics are enabled, so enable them

@@ -8,11 +8,11 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-nitro/go-ethereum/params"
 
-	"github.com/offchainlabs/nitro/solgen/go/v3_2_0/rollupgen"
-	"github.com/offchainlabs/nitro/statetransfer"
-	"github.com/offchainlabs/nitro/util/containers"
+	"github.com/tenderly/net-nitro/solgen/go/v3_2_0/rollupgen"
+	"github.com/tenderly/net-nitro/statetransfer"
+	"github.com/tenderly/net-nitro/util/containers"
 )
 
 var errClone = errors.New("clone probe")

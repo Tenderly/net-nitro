@@ -7,12 +7,12 @@ import (
 	"bytes"
 	"math/big"
 
-	"github.com/ethereum/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 
-	"github.com/offchainlabs/nitro/arbcompress"
-	"github.com/offchainlabs/nitro/daprovider"
-	"github.com/offchainlabs/nitro/solgen/go/node_interfacegen"
-	"github.com/offchainlabs/nitro/system_tests/v2/systest"
+	"github.com/tenderly/net-nitro/arbcompress"
+	"github.com/tenderly/net-nitro/daprovider"
+	"github.com/tenderly/net-nitro/solgen/go/node_interfacegen"
+	"github.com/tenderly/net-nitro/system_tests/v2/systest"
 )
 
 const (

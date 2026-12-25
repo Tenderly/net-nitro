@@ -12,14 +12,14 @@ import (
 
 	"github.com/Knetic/govaluate"
 
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-nitro/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/log"
+	"github.com/tenderly/net-nitro/go-ethereum/params"
 
-	"github.com/offchainlabs/nitro/arbnode/dataposter/config"
-	"github.com/offchainlabs/nitro/util/arbmath"
-	"github.com/offchainlabs/nitro/util/blobs"
-	"github.com/offchainlabs/nitro/util/floatmath"
+	"github.com/tenderly/net-nitro/arbnode/dataposter/config"
+	"github.com/tenderly/net-nitro/util/arbmath"
+	"github.com/tenderly/net-nitro/util/blobs"
+	"github.com/tenderly/net-nitro/util/floatmath"
 )
 
 var MinRbfIncrease = BlobSplit[arbmath.Bips]{

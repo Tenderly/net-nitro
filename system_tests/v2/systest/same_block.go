@@ -6,7 +6,7 @@ package systest
 import (
 	"errors"
 
-	"github.com/ethereum/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 )
 
 var ErrNotSequenced = errors.New("not sequenced: block size or gas limit reached")

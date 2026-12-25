@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/offchainlabs/nitro/arbnode"
-	"github.com/offchainlabs/nitro/execution/gethexec"
+	"github.com/tenderly/net-nitro/arbnode"
+	"github.com/tenderly/net-nitro/execution/gethexec"
 )
 
 // expectingFollower returns a follower that reads from a feed, so its waits don't mine blocks

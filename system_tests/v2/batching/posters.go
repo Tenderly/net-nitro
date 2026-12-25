@@ -6,14 +6,14 @@ package batching
 import (
 	"math/big"
 
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
 
-	"github.com/offchainlabs/nitro/arbnode"
-	dataposterconfig "github.com/offchainlabs/nitro/arbnode/dataposter/config"
-	"github.com/offchainlabs/nitro/arbnode/dataposter/externalsignertest"
-	"github.com/offchainlabs/nitro/solgen/go/bridgegen"
-	"github.com/offchainlabs/nitro/solgen/go/upgrade_executorgen"
-	"github.com/offchainlabs/nitro/system_tests/v2/systest"
+	"github.com/tenderly/net-nitro/arbnode"
+	dataposterconfig "github.com/tenderly/net-nitro/arbnode/dataposter/config"
+	"github.com/tenderly/net-nitro/arbnode/dataposter/externalsignertest"
+	"github.com/tenderly/net-nitro/solgen/go/bridgegen"
+	"github.com/tenderly/net-nitro/solgen/go/upgrade_executorgen"
+	"github.com/tenderly/net-nitro/system_tests/v2/systest"
 )
 
 // newBatchPoster builds an unstarted batch poster over the sequencer's node, posting from the L1

@@ -6,7 +6,7 @@ package changefeedtest
 import (
 	"testing"
 
-	"github.com/offchainlabs/nitro/util/testhelpers"
+	"github.com/tenderly/net-nitro/util/testhelpers"
 )
 
 // RequireSignal fails unless ch already holds a signal. Blocking instead would

@@ -8,7 +8,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/offchainlabs/nitro/mel"
+	"github.com/tenderly/net-nitro/mel"
 )
 
 func TestContractGeneration_ZeroValue_IsV3_2_0(t *testing.T) {

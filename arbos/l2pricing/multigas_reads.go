@@ -4,9 +4,9 @@
 package l2pricing
 
 import (
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-nitro/go-ethereum/log"
 
-	"github.com/offchainlabs/nitro/arbos/storage"
+	"github.com/tenderly/net-nitro/arbos/storage"
 )
 
 // Replay binaries for ArbOS 60 up to 70 may predate the removal of multi-gas pricing

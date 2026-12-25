@@ -8,9 +8,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
 
-	"github.com/offchainlabs/nitro/solgen/go/localgen"
+	"github.com/tenderly/net-nitro/solgen/go/localgen"
 )
 
 func isFilteredError(err error) bool {

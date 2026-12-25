@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ethereum/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 )
 
 // AdvanceTime seals one L1 block at least d past the current head's timestamp,

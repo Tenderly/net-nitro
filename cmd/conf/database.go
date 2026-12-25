@@ -13,11 +13,11 @@ import (
 
 	"github.com/spf13/pflag"
 
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/ethdb/pebble"
+	"github.com/tenderly/net-nitro/go-ethereum/core/rawdb"
+	"github.com/tenderly/net-nitro/go-ethereum/ethdb"
+	"github.com/tenderly/net-nitro/go-ethereum/ethdb/pebble"
 
-	"github.com/offchainlabs/nitro/util"
+	"github.com/tenderly/net-nitro/util"
 )
 
 const (
@@ -252,10 +252,10 @@ var PebbleExperimentalConfigDefault = PebbleExperimentalConfig{
 	TargetFileSize:            2 << 20, // 2 MB
 	TargetFileSizeEqualLevels: false,
 
-	L0CompactionConcurrency:   1,                                   // latest geth upstream default update: https://github.com/ethereum/go-ethereum/pull/33353
+	L0CompactionConcurrency:   1,                                   // latest geth upstream default update: https://github.com/tenderly/net-nitro/go-ethereum/pull/33353
 	CompactionDebtConcurrency: 1 << 28,                             // 256MB
 	ReadCompactionRate:        16000,                               // see ReadSamplingMultiplier comment
-	ReadSamplingMultiplier:    UninitializedReadSamplingMultiplier, // old upstream default disabled read sampling and read triggered compactions, new changes with pathdb in mind re-enable read sampling; see: https://github.com/ethereum/go-ethereum/pull/33353
+	ReadSamplingMultiplier:    UninitializedReadSamplingMultiplier, // old upstream default disabled read sampling and read triggered compactions, new changes with pathdb in mind re-enable read sampling; see: https://github.com/tenderly/net-nitro/go-ethereum/pull/33353
 	MaxWriterConcurrency:      0,
 	ForceWriterParallelism:    false,
 }

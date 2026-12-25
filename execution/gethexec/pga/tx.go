@@ -7,7 +7,7 @@ import (
 	"math/big"
 	"time"
 
-	"github.com/offchainlabs/nitro/util/arbmath"
+	"github.com/tenderly/net-nitro/util/arbmath"
 )
 
 // Tx is a transaction managed by the priority mempool. The sequencer's txQueueItem implements it;

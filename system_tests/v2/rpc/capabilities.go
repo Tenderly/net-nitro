@@ -4,10 +4,10 @@
 package rpc
 
 import (
-	"github.com/ethereum/go-ethereum/common/hexutil"
+	"github.com/tenderly/net-nitro/go-ethereum/common/hexutil"
 
-	"github.com/offchainlabs/nitro/execution/gethexec"
-	"github.com/offchainlabs/nitro/system_tests/v2/systest"
+	"github.com/tenderly/net-nitro/execution/gethexec"
+	"github.com/tenderly/net-nitro/system_tests/v2/systest"
 )
 
 var archiveNode = systest.WithNodeConfig(func(c *systest.NodeConfig, _ *systest.Env) {

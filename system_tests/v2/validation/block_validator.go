@@ -14,17 +14,17 @@ import (
 	"slices"
 	"strings"
 
-	ethereum "github.com/ethereum/go-ethereum"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/core/vm"
-	"github.com/ethereum/go-ethereum/core/vm/program"
+	ethereum "github.com/tenderly/net-nitro/go-ethereum"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/core/rawdb"
+	"github.com/tenderly/net-nitro/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/core/vm"
+	"github.com/tenderly/net-nitro/go-ethereum/core/vm/program"
 
-	"github.com/offchainlabs/nitro/arbutil"
-	"github.com/offchainlabs/nitro/system_tests/v2/systest"
-	testflag "github.com/offchainlabs/nitro/util/testhelpers/flag"
-	"github.com/offchainlabs/nitro/validator/server_api"
+	"github.com/tenderly/net-nitro/arbutil"
+	"github.com/tenderly/net-nitro/system_tests/v2/systest"
+	testflag "github.com/tenderly/net-nitro/util/testhelpers/flag"
+	"github.com/tenderly/net-nitro/validator/server_api"
 )
 
 func init() {

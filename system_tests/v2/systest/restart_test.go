@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/offchainlabs/nitro/arbnode"
+	"github.com/tenderly/net-nitro/arbnode"
 )
 
 func TestRestartHookChangingAPinFails(t *testing.T) {

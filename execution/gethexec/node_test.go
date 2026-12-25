@@ -6,7 +6,7 @@ package gethexec
 import (
 	"testing"
 
-	"github.com/offchainlabs/nitro/arbos/programs"
+	"github.com/tenderly/net-nitro/arbos/programs"
 )
 
 func TestStylusTargetConfigValidateNativeStackSize(t *testing.T) {

@@ -13,18 +13,18 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/node"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/node"
+	"github.com/tenderly/net-nitro/go-ethereum/params"
 
-	"github.com/offchainlabs/nitro/arbnode"
-	"github.com/offchainlabs/nitro/cmd/chaininfo"
-	"github.com/offchainlabs/nitro/solgen/go/mocks_legacy_gen"
-	"github.com/offchainlabs/nitro/solgen/go/yulgen"
-	"github.com/offchainlabs/nitro/statetransfer"
-	"github.com/offchainlabs/nitro/util/containers"
-	testflag "github.com/offchainlabs/nitro/util/testhelpers/flag"
-	"github.com/offchainlabs/nitro/validator/server_common"
+	"github.com/tenderly/net-nitro/arbnode"
+	"github.com/tenderly/net-nitro/cmd/chaininfo"
+	"github.com/tenderly/net-nitro/solgen/go/mocks_legacy_gen"
+	"github.com/tenderly/net-nitro/solgen/go/yulgen"
+	"github.com/tenderly/net-nitro/statetransfer"
+	"github.com/tenderly/net-nitro/util/containers"
+	testflag "github.com/tenderly/net-nitro/util/testhelpers/flag"
+	"github.com/tenderly/net-nitro/validator/server_common"
 )
 
 func TestChainConfigForSpec(t *testing.T) {

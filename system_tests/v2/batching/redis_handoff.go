@@ -7,7 +7,7 @@ import (
 	"math/big"
 	"time"
 
-	"github.com/offchainlabs/nitro/system_tests/v2/systest"
+	"github.com/tenderly/net-nitro/system_tests/v2/systest"
 )
 
 // Copy of the unexported arbnode.batchPosterSimpleRedisLockKey.

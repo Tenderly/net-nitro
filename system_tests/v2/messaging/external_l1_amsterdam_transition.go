@@ -9,11 +9,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ethereum/go-ethereum/params/forks"
+	"github.com/tenderly/net-nitro/go-ethereum/params/forks"
 
-	"github.com/offchainlabs/nitro/arbutil"
-	"github.com/offchainlabs/nitro/system_tests/v2/systest"
-	"github.com/offchainlabs/nitro/util/testhelpers/externall1"
+	"github.com/tenderly/net-nitro/arbutil"
+	"github.com/tenderly/net-nitro/system_tests/v2/systest"
+	"github.com/tenderly/net-nitro/util/testhelpers/externall1"
 )
 
 // amsterdamTime is far enough ahead that setup blocks can't cross it by wall

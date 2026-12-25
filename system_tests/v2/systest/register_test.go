@@ -7,9 +7,9 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-nitro/go-ethereum/params"
 
-	"github.com/offchainlabs/nitro/util/containers"
+	"github.com/tenderly/net-nitro/util/containers"
 )
 
 func stubRegistry(t *testing.T, bs ...*builder) {
@@ -274,7 +274,7 @@ func TestTestRecordsCallerPackage(t *testing.T) {
 	stubRegistry(t)
 
 	Test(testRunFoo)
-	const want = "github.com/offchainlabs/nitro/system_tests/v2/systest"
+	const want = "github.com/tenderly/net-nitro/system_tests/v2/systest"
 	if got := registry.items[0].pkgPath; got != want {
 		t.Fatalf("pkgPath = %q, want %q", got, want)
 	}

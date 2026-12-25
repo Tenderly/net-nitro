@@ -11,10 +11,10 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/ethereum/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 
-	"github.com/offchainlabs/nitro/arbos"
-	"github.com/offchainlabs/nitro/transactionfeed"
+	"github.com/tenderly/net-nitro/arbos"
+	"github.com/tenderly/net-nitro/transactionfeed"
 )
 
 type recordingBroadcaster struct {

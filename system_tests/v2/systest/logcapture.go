@@ -13,9 +13,9 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-nitro/go-ethereum/log"
 
-	"github.com/offchainlabs/nitro/util/changefeed"
+	"github.com/tenderly/net-nitro/util/changefeed"
 )
 
 // activeCapture holds the open capture of a WithLogCapture scenario, or nil.

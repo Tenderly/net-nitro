@@ -8,7 +8,7 @@ import (
 	"errors"
 	"time"
 
-	"github.com/offchainlabs/nitro/util/arbmath"
+	"github.com/tenderly/net-nitro/util/arbmath"
 )
 
 // Schedule tracks which PGA round of the block is active and decides when each execute phase begins.

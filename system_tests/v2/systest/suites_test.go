@@ -12,23 +12,23 @@ import (
 	"strings"
 	"testing"
 
-	_ "github.com/offchainlabs/nitro/system_tests/v2/arbos"
-	_ "github.com/offchainlabs/nitro/system_tests/v2/batching"
-	_ "github.com/offchainlabs/nitro/system_tests/v2/blocks"
-	_ "github.com/offchainlabs/nitro/system_tests/v2/da"
-	_ "github.com/offchainlabs/nitro/system_tests/v2/feed"
-	_ "github.com/offchainlabs/nitro/system_tests/v2/filtering"
-	_ "github.com/offchainlabs/nitro/system_tests/v2/gas"
-	_ "github.com/offchainlabs/nitro/system_tests/v2/genesis"
-	_ "github.com/offchainlabs/nitro/system_tests/v2/l3"
-	_ "github.com/offchainlabs/nitro/system_tests/v2/messaging"
-	_ "github.com/offchainlabs/nitro/system_tests/v2/rpc"
-	_ "github.com/offchainlabs/nitro/system_tests/v2/sequencer"
-	_ "github.com/offchainlabs/nitro/system_tests/v2/smoketest"
-	_ "github.com/offchainlabs/nitro/system_tests/v2/staking"
-	_ "github.com/offchainlabs/nitro/system_tests/v2/stylus"
-	"github.com/offchainlabs/nitro/system_tests/v2/systest"
-	_ "github.com/offchainlabs/nitro/system_tests/v2/validation"
+	_ "github.com/tenderly/net-nitro/system_tests/v2/arbos"
+	_ "github.com/tenderly/net-nitro/system_tests/v2/batching"
+	_ "github.com/tenderly/net-nitro/system_tests/v2/blocks"
+	_ "github.com/tenderly/net-nitro/system_tests/v2/da"
+	_ "github.com/tenderly/net-nitro/system_tests/v2/feed"
+	_ "github.com/tenderly/net-nitro/system_tests/v2/filtering"
+	_ "github.com/tenderly/net-nitro/system_tests/v2/gas"
+	_ "github.com/tenderly/net-nitro/system_tests/v2/genesis"
+	_ "github.com/tenderly/net-nitro/system_tests/v2/l3"
+	_ "github.com/tenderly/net-nitro/system_tests/v2/messaging"
+	_ "github.com/tenderly/net-nitro/system_tests/v2/rpc"
+	_ "github.com/tenderly/net-nitro/system_tests/v2/sequencer"
+	_ "github.com/tenderly/net-nitro/system_tests/v2/smoketest"
+	_ "github.com/tenderly/net-nitro/system_tests/v2/staking"
+	_ "github.com/tenderly/net-nitro/system_tests/v2/stylus"
+	"github.com/tenderly/net-nitro/system_tests/v2/systest"
+	_ "github.com/tenderly/net-nitro/system_tests/v2/validation"
 )
 
 func TestSubpackagesAreImported(t *testing.T) {
@@ -49,7 +49,7 @@ func TestSubpackagesAreImported(t *testing.T) {
 		if name == "systest" || strings.HasPrefix(name, ".") {
 			continue
 		}
-		want := fmt.Sprintf(`"github.com/offchainlabs/nitro/system_tests/v2/%s"`, name)
+		want := fmt.Sprintf(`"github.com/tenderly/net-nitro/system_tests/v2/%s"`, name)
 		if !strings.Contains(suitesSrc, want) {
 			t.Errorf("subpackage %q not blank-imported in suites_test.go — add:\n\t_ %s", name, want)
 		}

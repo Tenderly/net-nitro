@@ -13,19 +13,19 @@ import (
 
 	"github.com/holiman/uint256"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/crypto/kzg4844"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/crypto/kzg4844"
+	"github.com/tenderly/net-nitro/go-ethereum/log"
+	"github.com/tenderly/net-nitro/go-ethereum/rlp"
 
-	"github.com/offchainlabs/nitro/arbnode/dataposter/fees"
-	datapostermetrics "github.com/offchainlabs/nitro/arbnode/dataposter/metrics"
-	"github.com/offchainlabs/nitro/arbnode/dataposter/state"
-	"github.com/offchainlabs/nitro/arbnode/dataposter/storage"
-	"github.com/offchainlabs/nitro/util/arbmath"
-	"github.com/offchainlabs/nitro/util/blobs"
-	"github.com/offchainlabs/nitro/util/rpcclient"
+	"github.com/tenderly/net-nitro/arbnode/dataposter/fees"
+	datapostermetrics "github.com/tenderly/net-nitro/arbnode/dataposter/metrics"
+	"github.com/tenderly/net-nitro/arbnode/dataposter/state"
+	"github.com/tenderly/net-nitro/arbnode/dataposter/storage"
+	"github.com/tenderly/net-nitro/util/arbmath"
+	"github.com/tenderly/net-nitro/util/blobs"
+	"github.com/tenderly/net-nitro/util/rpcclient"
 )
 
 type PostTxOpts struct {

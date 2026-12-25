@@ -8,9 +8,9 @@ package arbtest
 import (
 	"testing"
 
-	"github.com/ethereum/go-ethereum/core/rawdb"
+	"github.com/tenderly/net-nitro/go-ethereum/core/rawdb"
 
-	"github.com/offchainlabs/nitro/execution/gethexec"
+	"github.com/tenderly/net-nitro/execution/gethexec"
 )
 
 func challengeBlockRecorderTestCases(t testing.TB) []blockRecorderTestCase {

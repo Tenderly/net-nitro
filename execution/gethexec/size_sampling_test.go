@@ -6,7 +6,7 @@ package gethexec
 import (
 	"testing"
 
-	"github.com/offchainlabs/nitro/util/arbmath"
+	"github.com/tenderly/net-nitro/util/arbmath"
 )
 
 const (

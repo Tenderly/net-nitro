@@ -5,7 +5,7 @@ package testhelpers
 import (
 	"testing"
 
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-nitro/go-ethereum/log"
 )
 
 func TestInitTestLogRestoresRootLogger(t *testing.T) {

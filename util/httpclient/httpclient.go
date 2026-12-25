@@ -10,9 +10,9 @@ import (
 	"io"
 	"net/http"
 
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-nitro/go-ethereum/log"
 
-	"github.com/offchainlabs/nitro/util/httperror"
+	"github.com/tenderly/net-nitro/util/httperror"
 )
 
 const errorBodyLimit = 1024

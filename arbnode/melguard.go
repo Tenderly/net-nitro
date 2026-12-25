@@ -6,9 +6,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/ethereum/go-ethereum/ethdb"
+	"github.com/tenderly/net-nitro/go-ethereum/ethdb"
 
-	"github.com/offchainlabs/nitro/arbnode/db/schema"
+	"github.com/tenderly/net-nitro/arbnode/db/schema"
 )
 
 var ErrMELStateInDatabase = errors.New(

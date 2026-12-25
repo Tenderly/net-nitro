@@ -16,8 +16,8 @@ import (
 	"text/tabwriter"
 	"time"
 
-	"github.com/offchainlabs/nitro/util/containers"
-	testflag "github.com/offchainlabs/nitro/util/testhelpers/flag"
+	"github.com/tenderly/net-nitro/util/containers"
+	testflag "github.com/tenderly/net-nitro/util/testhelpers/flag"
 )
 
 type cliFlags struct {

@@ -16,23 +16,23 @@ endif
 
 
 ifneq ($(origin NITRO_TAG),undefined)
- GOLANG_LDFLAGS += -X github.com/offchainlabs/nitro/nitroversion.tag=$(NITRO_TAG)
+ GOLANG_LDFLAGS += -X github.com/tenderly/net-nitro/nitroversion.tag=$(NITRO_TAG)
 endif
 
 ifneq ($(origin NITRO_BRANCH),undefined)
- GOLANG_LDFLAGS += -X github.com/offchainlabs/nitro/nitroversion.branch=$(NITRO_BRANCH)
+ GOLANG_LDFLAGS += -X github.com/tenderly/net-nitro/nitroversion.branch=$(NITRO_BRANCH)
 endif
 
 ifneq ($(origin NITRO_COMMIT),undefined)
- GOLANG_LDFLAGS += -X github.com/offchainlabs/nitro/nitroversion.commit=$(NITRO_COMMIT)
+ GOLANG_LDFLAGS += -X github.com/tenderly/net-nitro/nitroversion.commit=$(NITRO_COMMIT)
 endif
 
 ifneq ($(origin NITRO_DATETIME),undefined)
- GOLANG_LDFLAGS += -X github.com/offchainlabs/nitro/nitroversion.datetime=$(NITRO_DATETIME)
+ GOLANG_LDFLAGS += -X github.com/tenderly/net-nitro/nitroversion.datetime=$(NITRO_DATETIME)
 endif
 
 ifneq ($(origin NITRO_MODIFIED),undefined)
- GOLANG_LDFLAGS += -X github.com/offchainlabs/nitro/nitroversion.modified=$(NITRO_MODIFIED)
+ GOLANG_LDFLAGS += -X github.com/tenderly/net-nitro/nitroversion.modified=$(NITRO_MODIFIED)
 endif
 
 # Stripped-binary build (STRIP=1): adds -s -w to Go ldflags, -trimpath to go
@@ -479,7 +479,7 @@ $(output_root)/bin/l1-%/geth: $(DEP_PREDICATE) l1-forks.json
 		|| { echo "l1-forks.json has no entry named '$*' with a gethPin" >&2; exit 1; }; \
 	mkdir -p $(dir $@) && \
 	GOTOOLCHAIN=$(upstream_geth_toolchain) GOBIN=$(abspath $(dir $@)) \
-		go install github.com/ethereum/go-ethereum/cmd/geth@$$pin
+		go install github.com/tenderly/net-nitro/go-ethereum/cmd/geth@$$pin
 
 $(output_root)/bin/nitro: $(DEP_PREDICATE) build-node-deps
 	go build $(GOLANG_PARAMS) -o $@ "$(CURDIR)/cmd/nitro"

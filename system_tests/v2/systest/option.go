@@ -12,14 +12,14 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/params/forks"
+	"github.com/tenderly/net-nitro/go-ethereum/params"
+	"github.com/tenderly/net-nitro/go-ethereum/params/forks"
 
-	"github.com/offchainlabs/nitro/solgen/go/v3_2_0/rollupgen"
-	"github.com/offchainlabs/nitro/statetransfer"
-	arbtest "github.com/offchainlabs/nitro/system_tests"
-	"github.com/offchainlabs/nitro/util/containers"
-	"github.com/offchainlabs/nitro/util/testhelpers/externall1"
+	"github.com/tenderly/net-nitro/solgen/go/v3_2_0/rollupgen"
+	"github.com/tenderly/net-nitro/statetransfer"
+	arbtest "github.com/tenderly/net-nitro/system_tests"
+	"github.com/tenderly/net-nitro/util/containers"
+	"github.com/tenderly/net-nitro/util/testhelpers/externall1"
 )
 
 // TestOption mutates a fresh internal builder during Test. Functions

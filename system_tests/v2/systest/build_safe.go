@@ -8,12 +8,12 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/ethclient"
+	"github.com/tenderly/net-nitro/go-ethereum/common"
+	"github.com/tenderly/net-nitro/go-ethereum/ethclient"
 
-	"github.com/offchainlabs/nitro/solgen/go/contractsgen"
-	"github.com/offchainlabs/nitro/solgen/go/proxiesgen"
-	arbtest "github.com/offchainlabs/nitro/system_tests"
+	"github.com/tenderly/net-nitro/solgen/go/contractsgen"
+	"github.com/tenderly/net-nitro/solgen/go/proxiesgen"
+	arbtest "github.com/tenderly/net-nitro/system_tests"
 )
 
 // deployFastConfirmSafe deploys a Safe requiring every owner's approval, for use

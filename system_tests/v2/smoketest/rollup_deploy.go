@@ -6,8 +6,8 @@ package smoketest
 import (
 	"math/big"
 
-	"github.com/offchainlabs/nitro/solgen/go/v3_2_0/rollupgen"
-	"github.com/offchainlabs/nitro/system_tests/v2/systest"
+	"github.com/tenderly/net-nitro/solgen/go/v3_2_0/rollupgen"
+	"github.com/tenderly/net-nitro/system_tests/v2/systest"
 )
 
 const overriddenMinimumAssertionPeriod = 7

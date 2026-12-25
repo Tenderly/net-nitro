@@ -11,10 +11,10 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-nitro/go-ethereum/log"
+	"github.com/tenderly/net-nitro/go-ethereum/rpc"
 
-	"github.com/offchainlabs/nitro/arbnode/dataposter/config"
+	"github.com/tenderly/net-nitro/arbnode/dataposter/config"
 )
 
 func rpcClient(ctx context.Context, opts *config.ExternalSignerConfig) (*rpc.Client, error) {

@@ -4,7 +4,7 @@
 package arbos
 
 import (
-	"github.com/ethereum/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 )
 
 // TxExecution is a user transaction that has executed in a block still under construction.

@@ -4,8 +4,8 @@
 package blocks
 
 import (
-	"github.com/offchainlabs/nitro/solgen/go/localgen"
-	"github.com/offchainlabs/nitro/system_tests/v2/systest"
+	"github.com/tenderly/net-nitro/solgen/go/localgen"
+	"github.com/tenderly/net-nitro/system_tests/v2/systest"
 )
 
 // WithL1() is used because Arbitrum resolves block.number to the L1

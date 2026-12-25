@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	arbtest "github.com/offchainlabs/nitro/system_tests"
+	arbtest "github.com/tenderly/net-nitro/system_tests"
 )
 
 // infoChildEnv marks a re-run of this test binary. Tests that need a failing

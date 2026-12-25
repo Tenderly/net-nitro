@@ -11,10 +11,10 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-nitro/go-ethereum/params"
 
-	"github.com/offchainlabs/nitro/arbnode"
-	"github.com/offchainlabs/nitro/staker/validatorwallet"
+	"github.com/tenderly/net-nitro/arbnode"
+	"github.com/tenderly/net-nitro/staker/validatorwallet"
 )
 
 func TestGetValidatorWalletContractWithDataposterOnlyUsedToCreateValidatorWalletContract(t *testing.T) {
