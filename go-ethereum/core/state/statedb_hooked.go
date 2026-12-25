@@ -408,3 +408,19 @@ func (s *hookedStateDB) GetCurrentTxLogs() []*types.Log {
 func (s *hookedStateDB) GetAccessList() (addresses map[common.Address]int, slots []map[common.Hash]struct{}) {
 	return s.inner.GetAccessList()
 }
+
+func (s *hookedStateDB) Error() error {
+	return s.inner.Error()
+}
+
+func (s *hookedStateDB) SetBalance(addr common.Address, amount *uint256.Int, reason tracing.BalanceChangeReason) {
+	s.inner.SetBalance(addr, amount, reason)
+}
+
+func (s *hookedStateDB) SetStorage(addr common.Address, storage map[common.Hash]common.Hash) {
+	s.inner.SetStorage(addr, storage)
+}
+
+func (s *hookedStateDB) CopyVMStateDB() any {
+	return NewHookedState(s.inner.Copy(), s.hooks)
+}

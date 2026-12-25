@@ -24,7 +24,6 @@ import (
 
 	"github.com/tenderly/net-nitro/go-ethereum/arbitrum/filter"
 	"github.com/tenderly/net-nitro/go-ethereum/core"
-	"github.com/tenderly/net-nitro/go-ethereum/core/state"
 	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 	"github.com/tenderly/net-nitro/go-ethereum/core/vm"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
@@ -45,7 +44,7 @@ type Options struct {
 	Config *params.ChainConfig // Chain configuration for hard fork selection
 	Chain  core.ChainContext   // Chain context to access past block hashes
 	Header *types.Header       // Header defining the block context to execute in
-	State  *state.StateDB      // Pre-state on top of which to estimate the gas
+	State  vm.StateDB          // Pre-state on top of which to estimate the gas
 
 	BlobBaseFee *big.Int // BlobBaseFee optionally overrides the blob base fee in the execution context.
 
@@ -53,7 +52,7 @@ type Options struct {
 
 	// Arbitrum
 	Backend          core.NodeInterfaceBackendAPI
-	RunScheduledTxes func(context.Context, core.NodeInterfaceBackendAPI, *state.StateDB, *types.Header, vm.BlockContext, *core.MessageRunContext, *core.ExecutionResult, core.TxFilterer) (*core.ExecutionResult, error)
+	RunScheduledTxes func(context.Context, core.NodeInterfaceBackendAPI, vm.StateDB, *types.Header, vm.BlockContext, *core.MessageRunContext, *core.ExecutionResult, core.TxFilterer) (*core.ExecutionResult, error)
 	TxFilterer       core.TxFilterer // If non-nil, applies address/event filtering during estimation
 }
 

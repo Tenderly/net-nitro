@@ -25,7 +25,6 @@ import (
 
 	"github.com/tenderly/net-nitro/go-ethereum/common"
 	"github.com/tenderly/net-nitro/go-ethereum/common/hexutil"
-	"github.com/tenderly/net-nitro/go-ethereum/core/state"
 	"github.com/tenderly/net-nitro/go-ethereum/core/tracing"
 	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 	"github.com/tenderly/net-nitro/go-ethereum/core/vm"
@@ -57,7 +56,7 @@ func (diff *StateOverride) has(address common.Address) bool {
 }
 
 // Apply overrides the fields of specified accounts into the given state.
-func (diff *StateOverride) Apply(statedb *state.StateDB, precompiles vm.PrecompiledContracts) error {
+func (diff *StateOverride) Apply(statedb vm.StateDB, precompiles vm.PrecompiledContracts) error {
 	if diff == nil {
 		return nil
 	}

@@ -197,7 +197,7 @@ func (b *gasBudget) consume(amount uint64) error {
 // it is not safe for concurrent use.
 type simulator struct {
 	b              Backend
-	state          *state.StateDB
+	state          vm.StateDB
 	base           *types.Header
 	chainConfig    *params.ChainConfig
 	budget         *gasBudget
@@ -311,9 +311,13 @@ func (sim *simulator) processBlock(ctx context.Context, block *simBlock, header,
 		// of the sender when translating the arguments into a transaction object.
 		senders = make(map[common.Hash]common.Address)
 	)
-	tracingStateDB := vm.StateDB(sim.state)
+	tracingStateDB := sim.state
 	if hooks := tracer.Hooks(); hooks != nil {
-		tracingStateDB = state.NewHookedState(sim.state, hooks)
+		concreteState, ok := sim.state.(*state.StateDB)
+		if !ok {
+			return nil, nil, nil, errors.New("simulate: tracer hooks require a concrete *state.StateDB backend")
+		}
+		tracingStateDB = state.NewHookedState(concreteState, hooks)
 	}
 	evm := vm.NewEVM(blockContext, tracingStateDB, sim.chainConfig, *vmConfig)
 	defer evm.Release()
@@ -359,7 +363,8 @@ func (sim *simulator) processBlock(ctx context.Context, block *simBlock, header,
 		} else {
 			root = sim.state.IntermediateRoot(evm.GetRules()).Bytes()
 		}
-		receipts[i] = core.MakeReceipt(evm, result, sim.state, blockContext.BlockNumber, common.Hash{}, blockContext.Time, tx, gp.CumulativeUsed(), root)
+		concreteSimState, _ := sim.state.(*state.StateDB)
+		receipts[i] = core.MakeReceipt(evm, result, concreteSimState, blockContext.BlockNumber, common.Hash{}, blockContext.Time, tx, gp.CumulativeUsed(), root)
 		blobGasUsed += receipts[i].BlobGasUsed
 
 		// Make sure the gas cap is still enforced. It's only for
@@ -420,7 +425,11 @@ func (sim *simulator) processBlock(ctx context.Context, block *simBlock, header,
 	sim.b.Engine().Finalize(chainHeadReader, header, sim.state, blockBody)
 
 	// Assemble the block
-	b := core.AssembleBlock(chainHeadReader, header, sim.state, blockBody, receipts, blockAccessList)
+	concreteAssembleState, ok := sim.state.(*state.StateDB)
+	if !ok {
+		return nil, nil, nil, errors.New("simulate: AssembleBlock requires a concrete *state.StateDB backend")
+	}
+	b := core.AssembleBlock(chainHeadReader, header, concreteAssembleState, blockBody, receipts, blockAccessList)
 
 	repairLogs(callResults, b.Hash())
 	return b, callResults, senders, nil

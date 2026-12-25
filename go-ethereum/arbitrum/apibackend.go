@@ -315,11 +315,15 @@ func (a *APIBackend) FeeHistory(
 
 	// use the most recent average compute rate for all blocks
 	// note: while we could query this value for each block, it'd be prohibitively expensive
-	state, _, err := a.StateAndHeaderByNumber(ctx, newestBlock)
+	vmState, _, err := a.StateAndHeaderByNumber(ctx, newestBlock)
 	if err != nil {
 		return common.Big0, nil, nil, nil, nil, nil, err
 	}
-	speedLimit, err := core.GetArbOSSpeedLimitPerSecond(state)
+	concreteState, ok := vmState.(*state.StateDB)
+	if !ok {
+		return common.Big0, nil, nil, nil, nil, nil, errors.New("FeeHistory: backend returned non-state.StateDB")
+	}
+	speedLimit, err := core.GetArbOSSpeedLimitPerSecond(concreteState)
 	if err != nil {
 		return common.Big0, nil, nil, nil, nil, nil, err
 	}
@@ -674,12 +678,12 @@ func StateAndHeaderFromHeader(ctx context.Context, chainDb ethdb.Database, bc *c
 	return statedb, header, err
 }
 
-func (a *APIBackend) StateAndHeaderByNumber(ctx context.Context, number rpc.BlockNumber) (*state.StateDB, *types.Header, error) {
+func (a *APIBackend) StateAndHeaderByNumber(ctx context.Context, number rpc.BlockNumber) (vm.StateDB, *types.Header, error) {
 	header, err := a.HeaderByNumber(ctx, number)
 	return StateAndHeaderFromHeader(ctx, a.ChainDb(), a.b.arb.BlockChain(), a.b.config.MaxRecreateStateDepth, header, err, a.archiveClientsManager)
 }
 
-func (a *APIBackend) StateAndHeaderByNumberOrHash(ctx context.Context, blockNrOrHash rpc.BlockNumberOrHash) (*state.StateDB, *types.Header, error) {
+func (a *APIBackend) StateAndHeaderByNumberOrHash(ctx context.Context, blockNrOrHash rpc.BlockNumberOrHash) (vm.StateDB, *types.Header, error) {
 	header, err := a.HeaderByNumberOrHash(ctx, blockNrOrHash)
 	hash, ishash := blockNrOrHash.Hash()
 	bc := a.BlockChain()
@@ -753,7 +757,7 @@ func (a *APIBackend) GetCanonicalReceipt(tx *types.Transaction, blockHash common
 	return a.BlockChain().GetCanonicalReceipt(tx, blockHash, blockNumber, blockIndex)
 }
 
-func (a *APIBackend) GetEVM(ctx context.Context, state *state.StateDB, header *types.Header, vmConfig *vm.Config, blockCtx *vm.BlockContext) *vm.EVM {
+func (a *APIBackend) GetEVM(ctx context.Context, state vm.StateDB, header *types.Header, vmConfig *vm.Config, blockCtx *vm.BlockContext) *vm.EVM {
 	if vmConfig == nil {
 		vmConfig = a.BlockChain().GetVMConfig()
 	}
@@ -854,7 +858,7 @@ func (a *APIBackend) Engine() consensus.Engine {
 	return a.b.Engine()
 }
 
-func (a *APIBackend) Pending() (*types.Block, types.Receipts, *state.StateDB) {
+func (a *APIBackend) Pending() (*types.Block, types.Receipts, vm.StateDB) {
 	return nil, nil, nil
 }
 

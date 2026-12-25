@@ -30,8 +30,8 @@ import (
 	"github.com/tenderly/net-nitro/go-ethereum/common/hexutil"
 	"github.com/tenderly/net-nitro/go-ethereum/consensus/misc/eip4844"
 	"github.com/tenderly/net-nitro/go-ethereum/core"
-	"github.com/tenderly/net-nitro/go-ethereum/core/state"
 	"github.com/tenderly/net-nitro/go-ethereum/core/types"
+	"github.com/tenderly/net-nitro/go-ethereum/core/vm"
 	"github.com/tenderly/net-nitro/go-ethereum/crypto/kzg4844"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
 	"github.com/tenderly/net-nitro/go-ethereum/params"
@@ -473,7 +473,7 @@ func (args *TransactionArgs) CallDefaults(globalGasCap uint64, baseFee *big.Int,
 }
 
 // Assumes that fields are not nil, i.e. setDefaults or CallDefaults has been called.
-func (args *TransactionArgs) ToMessage(baseFee *big.Int, globalGasCap uint64, header *types.Header, state *state.StateDB, runCtx *core.MessageRunContext, skipNonceCheck bool) *core.Message {
+func (args *TransactionArgs) ToMessage(baseFee *big.Int, globalGasCap uint64, header *types.Header, state vm.StateDB, runCtx *core.MessageRunContext, skipNonceCheck bool) *core.Message {
 	var (
 		gasPrice  *uint256.Int
 		gasFeeCap *uint256.Int

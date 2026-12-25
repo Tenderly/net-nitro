@@ -1764,3 +1764,9 @@ func (s *StateDB) Witness() *stateless.Witness {
 func (s *StateDB) AccessEvents() *AccessEvents {
 	return s.accessEvents
 }
+
+// CopyVMStateDB returns a deep copy as an `any` so the vm package can obtain an
+// independent StateDB without a direct *state.StateDB return type.
+func (s *StateDB) CopyVMStateDB() any {
+	return s.Copy()
+}

@@ -50,11 +50,16 @@ func init() {
 	core.InterceptRPCMessage = func(
 		msg *core.Message,
 		ctx context.Context,
-		statedb *state.StateDB,
+		vmStatedb vm.StateDB,
 		header *types.Header,
 		backend core.NodeInterfaceBackendAPI,
 		blockCtx *vm.BlockContext,
 	) (*core.Message, *ExecutionResult, error) {
+		statedb, ok := vmStatedb.(*state.StateDB)
+		if !ok {
+			// NodeInterface precompile dispatch needs concrete arbos state access; non-state.StateDB wrappers pass through.
+			return msg, nil, nil
+		}
 		to := msg.To
 		arbosVersion := arbosState.ArbOSVersion(statedb) // check ArbOS has been installed
 		if to != nil && arbosVersion != 0 {
@@ -116,7 +121,12 @@ func init() {
 		return msg, nil, nil
 	}
 
-	core.RPCPostingGasHook = func(msg *core.Message, header *types.Header, statedb *state.StateDB) (uint64, error) {
+	core.RPCPostingGasHook = func(msg *core.Message, header *types.Header, vmStatedb vm.StateDB) (uint64, error) {
+		statedb, ok := vmStatedb.(*state.StateDB)
+		if !ok {
+			// Non-state.StateDB backends (e.g. external simulation wrappers) skip poster-gas accounting.
+			return 0, nil
+		}
 		arbosVersion := arbosState.ArbOSVersion(statedb)
 		if arbosVersion == 0 {
 			// ArbOS hasn't been installed, so use the vanilla gas cap

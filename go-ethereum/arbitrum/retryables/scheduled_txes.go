@@ -5,7 +5,6 @@ import (
 	"math"
 
 	"github.com/tenderly/net-nitro/go-ethereum/core"
-	"github.com/tenderly/net-nitro/go-ethereum/core/state"
 	"github.com/tenderly/net-nitro/go-ethereum/core/types"
 	"github.com/tenderly/net-nitro/go-ethereum/core/vm"
 	"github.com/tenderly/net-nitro/go-ethereum/log"
@@ -15,7 +14,7 @@ import (
 // cascading redeems. It runs when either gas estimation is active (to account for
 // scheduled gas usage) or when txFilterer is non-nil (to execute scheduled txes
 // and collect their touched addresses for address-based filtering).
-func RunScheduledTxes(ctx context.Context, b core.NodeInterfaceBackendAPI, statedb *state.StateDB, header *types.Header, blockCtx vm.BlockContext, runCtx *core.MessageRunContext, result *core.ExecutionResult, txFilterer core.TxFilterer) (*core.ExecutionResult, error) {
+func RunScheduledTxes(ctx context.Context, b core.NodeInterfaceBackendAPI, statedb vm.StateDB, header *types.Header, blockCtx vm.BlockContext, runCtx *core.MessageRunContext, result *core.ExecutionResult, txFilterer core.TxFilterer) (*core.ExecutionResult, error) {
 	// If we're not doing gas estimation and there's no tx filter, we don't need to run scheduled txes at all.
 	if !runCtx.IsGasEstimation() && txFilterer == nil {
 		return result, nil

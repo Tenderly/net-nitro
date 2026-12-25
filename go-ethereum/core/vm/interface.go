@@ -139,6 +139,14 @@ type StateDB interface {
 
 	AccessEvents() *state.AccessEvents
 
+	// Error returns the memorized database failure occurred earlier.
+	Error() error
+
+	// SetBalance overrides the balance at addr to amount (used by eth_call overrides).
+	SetBalance(addr common.Address, amount *uint256.Int, reason tracing.BalanceChangeReason)
+	// SetStorage replaces the contract storage at addr with the provided map.
+	SetStorage(addr common.Address, storage map[common.Hash]common.Hash)
+
 	// Finalise must be invoked at the end of a transaction
 	Finalise(rules params.Rules) *bal.ConstructionBlockAccessList
 	SetTxContext(thash common.Hash, ti int, blockAccessIndex uint32)
@@ -146,4 +154,17 @@ type StateDB interface {
 	IntermediateRoot(params.Rules) common.Hash
 
 	Reader() state.Reader
+}
+
+// CopyStateDB returns an independent copy of s suitable for trial execution
+// (e.g. binary-search gas estimation, access-list tracing). State package can't
+// import vm, so the canonical Copy() return type stays *state.StateDB; this helper
+// indirects through an any-returning CopyVMStateDB hook that implementations expose.
+func CopyStateDB(s StateDB) StateDB {
+	if c, ok := s.(interface{ CopyVMStateDB() any }); ok {
+		if r, ok := c.CopyVMStateDB().(StateDB); ok {
+			return r
+		}
+	}
+	panic("vm.CopyStateDB: StateDB implementation doesn't support copy")
 }
